@@ -7732,3 +7732,14 @@
 {"t": "2026-11-28T21:48:56+00:00", "uid": "dvcresalemarket:AKE6466", "event": "gone", "last": {"price": 8580.0, "price_per_point": 132.0, "availability": "pending"}}
 {"t": "2026-11-28T21:48:56+00:00", "uid": "dvcresalemarket:SSA8686", "event": "gone", "last": {"price": 12000.0, "price_per_point": 120.0, "availability": "pending"}}
 {"t": "2026-11-28T21:48:56+00:00", "uid": "dvcsales:OK42517", "event": "gone", "last": {"price": 11250.0, "price_per_point": 75.0, "availability": "available"}}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:AU73558", "event": "price_change", "changes": {"price": [10500.0, 9900.0], "price_per_point": [105.0, 99.0], "availability": ["pending", "available"], "status_raw": ["Offer Accepted", "New"]}}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:OKC5079", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcsales:BW443", "event": "new"}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:RRA1204", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:DHA1144", "event": "new"}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:BL23876", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:CC23050", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["Small Contract", "Offer Accepted"]}}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:BL83869", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:PLA4726", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["New", "Offer Accepted"]}}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:GFA3406", "event": "new"}
+{"t": "2026-11-29T02:44:27+00:00", "uid": "dvcresalemarket:PLB4727", "event": "new"}
