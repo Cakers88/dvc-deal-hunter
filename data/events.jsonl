@@ -7809,3 +7809,62 @@
 {"t": "2026-11-30T10:33:55+00:00", "uid": "dvcsales:AU398", "event": "gone", "last": {"price": 21730.0, "price_per_point": 106.0, "availability": "available"}}
 {"t": "2026-11-30T10:33:55+00:00", "uid": "dvcsales:BL536", "event": "gone", "last": {"price": 25200.0, "price_per_point": 120.0, "availability": "available"}}
 {"t": "2026-11-30T10:33:55+00:00", "uid": "dvcsales:HH381", "event": "gone", "last": {"price": 15500.0, "price_per_point": 62.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:616097", "event": "price_change", "changes": {"price": [21620.0, 21160.0], "price_per_point": [94.0, 92.0]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:616168", "event": "price_change", "changes": {"price": [2970.0, 2820.0], "price_per_point": [99.0, 94.0]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:AUL242LBF1", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["Low But Firm", "Sale Pending"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:AU73558", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["New", "Offer Accepted"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcsales:AU418", "event": "price_change", "changes": {"price": [20000.0, 19800.0], "price_per_point": [100.0, 99.0]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:VB32590", "event": "price_change", "changes": {"price": [5900.0, 5200.0], "price_per_point": [59.0, 52.0], "status_raw": ["Reduced", "Certified Hot Price"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:OKA5014", "event": "price_change", "changes": {"price": [25500.0, 24600.0], "price_per_point": [85.0, 82.0]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:OK75101", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["New", "Offer Accepted"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:BRB1947", "event": "price_change", "changes": {"price": [28420.0, 28130.0], "price_per_point": [98.0, 97.0], "status_raw": ["Certified Hot Price", "Reduced"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcsales:BR237", "event": "price_change", "changes": {"price": [33000.0, 29400.0], "price_per_point": [110.0, 98.0]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "buyandselldvc:SSR707", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["Available", "Sale Pending"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:AK455LBF1", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["New", "Sale Pending"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:616588", "event": "price_change", "changes": {"price": [6300.0, 6000.0], "price_per_point": [105.0, 100.0]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:SSB6929", "event": "price_change", "changes": {"price": [14280.0, 14140.0], "price_per_point": [102.0, 101.0], "status_raw": ["Certified Hot Price", "Reduced"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:SSB8746", "event": "price_change", "changes": {"price": [14280.0, 14140.0], "price_per_point": [102.0, 101.0], "status_raw": ["Certified Hot Price", "Reduced"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:SSB8747", "event": "price_change", "changes": {"price": [14280.0, 14140.0], "price_per_point": [102.0, 101.0], "status_raw": ["Certified Hot Price", "Reduced"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:SSG8795", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:SSA8732", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:AKA6373", "event": "price_change", "changes": {"price": [16350.0, 15750.0], "price_per_point": [109.0, 105.0]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:617360", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:617364", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:AK76585", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresaleexperts:AKV32250", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:617365", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:SS68739", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "vacationclublife:4301740000156498004", "event": "price_change", "changes": {"price": [37500.0, 36000.0], "price_per_point": [125.0, 120.0], "status_raw": ["Active", "Reduced"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:OK95154", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcstore:BW360-08-1124", "event": "status_change", "changes": {"availability": ["pending", "sold"], "status_raw": ["sale pending", "sold"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:RRA1204", "event": "status_change", "changes": {"availability": ["pending", "available"], "status_raw": ["Sale Pending", "New"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:CC303", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["New", "Sale Pending"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:AK36609", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresaleexperts:AKV32251", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:BCE2595", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:CC83056", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:BCG2612", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "vacationclublife:4301740000157778002", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:GF33362", "event": "price_change", "changes": {"price": [33000.0, 32000.0], "price_per_point": [165.0, 160.0], "availability": ["available", "pending"], "status_raw": ["New", "Offer Accepted"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:616428", "event": "new", "relisted": true, "gone_at": "2026-11-24T10:08:46+00:00", "changes": {"price": [16900.0, 59150.0]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:GF33344", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["Available", "Offer Accepted"]}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:613427", "event": "new"}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "buyandselldvc:AKV703", "event": "gone", "last": {"price": 5750.0, "price_per_point": 115.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcmarket:616321", "event": "gone", "last": {"price": 38735.0, "price_per_point": 127.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresaleexperts:AUL56940", "event": "gone", "last": {"price": 14240.0, "price_per_point": 89.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresaleexperts:BWV77062", "event": "gone", "last": {"price": 24800.0, "price_per_point": 124.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresaleexperts:POL97830", "event": "gone", "last": {"price": 59150.0, "price_per_point": 169.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresaleexperts:VGF53950", "event": "gone", "last": {"price": 22230.0, "price_per_point": 171.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresaleexperts:VGF64001", "event": "gone", "last": {"price": 8800.0, "price_per_point": 176.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:PL74703", "event": "gone", "last": {"price": 27300.0, "price_per_point": 182.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcresalemarket:SSE8744", "event": "gone", "last": {"price": 5800.0, "price_per_point": 116.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcsales:GF356", "event": "gone", "last": {"price": 25050.0, "price_per_point": 167.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcsales:SS1308", "event": "gone", "last": {"price": 14400.0, "price_per_point": 96.0, "availability": "available"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:AK566BM", "event": "gone", "last": {"price": 15200.0, "price_per_point": 95.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:BLT535AM", "event": "gone", "last": {"price": 25000.0, "price_per_point": 125.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:BR144LBF1", "event": "gone", "last": {"price": 31600.0, "price_per_point": 79.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:OKW517BM", "event": "gone", "last": {"price": 18900.0, "price_per_point": 90.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:POLY371LBF1", "event": "gone", "last": {"price": 9900.0, "price_per_point": 165.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:SSR589PN", "event": "gone", "last": {"price": 22250.0, "price_per_point": 89.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:SSR617AM", "event": "gone", "last": {"price": 13950.0, "price_per_point": 93.0, "availability": "pending"}}
+{"t": "2026-11-30T23:41:20+00:00", "uid": "dvcshop:SSR618AM", "event": "gone", "last": {"price": 14880.0, "price_per_point": 93.0, "availability": "pending"}}
