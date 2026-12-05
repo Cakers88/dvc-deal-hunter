@@ -8239,3 +8239,29 @@
 {"t": "2026-12-05T17:19:59+00:00", "uid": "dvcsales:BW434", "event": "gone", "last": {"price": 31059.0, "price_per_point": 119.0, "availability": "available"}}
 {"t": "2026-12-05T17:19:59+00:00", "uid": "dvcsales:OK57168", "event": "gone", "last": {"price": 10000.0, "price_per_point": 80.0, "availability": "available"}}
 {"t": "2026-12-05T17:19:59+00:00", "uid": "dvcsales:RV355", "event": "gone", "last": {"price": 17000.0, "price_per_point": 170.0, "availability": "available"}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcsales:OK42518", "event": "price_change", "changes": {"price": [1925.0, 1875.0], "price_per_point": [77.0, 75.0]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcsales:OK42519", "event": "price_change", "changes": {"price": [2695.0, 2625.0], "price_per_point": [77.0, 75.0]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcsales:OK42508", "event": "price_change", "changes": {"price": [17820.0, 17600.0], "price_per_point": [81.0, 80.0]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:SS88440", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresaleexperts:OKW31432", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresaleexperts:OKW31430", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresaleexperts:SSR53800", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresaleexperts:SSR31431", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:AK26452", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["New", "Offer Accepted"]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:SSG8757", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["Small Contract", "Offer Accepted"]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:RRF2384", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcstore:RV250-08-1030", "event": "price_change", "changes": {"price": [32500.0, 32000.0], "price_per_point": [130.0, 128.0]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresaleexperts:BLT55553", "event": "price_change", "changes": {"price": [21920.0, 20800.0], "price_per_point": [137.0, 130.0]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "buyandselldvc:BWV701", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["Available", "Sale Pending"]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresaleexperts:WCC22110", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcmarket:617292", "event": "price_change", "changes": {"price": [22350.0, 21600.0], "price_per_point": [149.0, 144.0]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:BC82616", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresaleexperts:WCC22111", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:CC83062", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:PL84658", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:PL84724", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:PL84725", "event": "new"}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcresalemarket:GCE1870", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["New", "Offer Accepted"]}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcmarket:617423", "event": "gone", "last": {"price": 7500.0, "price_per_point": 150.0, "availability": "available"}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcsales:BL530", "event": "gone", "last": {"price": 14600.0, "price_per_point": 146.0, "availability": "available"}}
+{"t": "2026-12-05T23:22:22+00:00", "uid": "dvcsales:BL531", "event": "gone", "last": {"price": 14300.0, "price_per_point": 143.0, "availability": "available"}}
