@@ -8406,3 +8406,12 @@
 {"t": "2026-12-07T02:52:37+00:00", "uid": "dvcsales:BL541", "event": "gone", "last": {"price": 20000.0, "price_per_point": 125.0, "availability": "available"}}
 {"t": "2026-12-07T02:52:37+00:00", "uid": "dvcsales:OK57168", "event": "gone", "last": {"price": 11875.0, "price_per_point": 95.0, "availability": "available"}}
 {"t": "2026-12-07T02:52:37+00:00", "uid": "dvcsales:SS1336", "event": "gone", "last": {"price": 10200.0, "price_per_point": 102.0, "availability": "available"}}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcresalemarket:OK25018", "event": "price_change", "changes": {"price": [12300.0, 12450.0], "price_per_point": [82.0, 83.0], "status_raw": ["New", "Holiday Bonus Savings, Get an Additional $500 Off Now!"]}}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcsales:SS1336", "event": "new", "relisted": true, "gone_at": "2026-12-07T02:52:37+00:00", "changes": {}}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcresalemarket:SS28590", "event": "price_change", "changes": {"price": [25974.0, 26208.0], "price_per_point": [111.0, 112.0], "status_raw": ["New", "Holiday Bonus Savings, Get an Additional $750 Off Now!"]}}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcresalemarket:AK26540", "event": "status_change", "changes": {"status_raw": ["Available", "Holiday Bonus Savings, Get an Additional $1,000 Off Now!"]}}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcsales:AK845", "event": "new"}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcmarket:616227", "event": "new", "relisted": true, "gone_at": "2026-12-03T13:37:19+00:00", "changes": {}}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcmarket:617278", "event": "new", "relisted": true, "gone_at": "2026-12-03T13:37:19+00:00", "changes": {}}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcmarket:617414", "event": "gone", "last": {"price": 20000.0, "price_per_point": 125.0, "availability": "available"}}
+{"t": "2026-12-07T13:07:47+00:00", "uid": "dvcsales:SS1309", "event": "gone", "last": {"price": 17340.0, "price_per_point": 102.0, "availability": "available"}}
