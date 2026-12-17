@@ -9294,3 +9294,14 @@
 {"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:617283", "event": "gone", "last": {"price": 9800.0, "price_per_point": 98.0, "availability": "available"}}
 {"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:617647", "event": "gone", "last": {"price": 33990.0, "price_per_point": 103.0, "availability": "available"}}
 {"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:617675", "event": "gone", "last": {"price": 11500.0, "price_per_point": 92.0, "availability": "available"}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "buyandselldvc:VBR193", "event": "price_change", "changes": {"price": [10340.0, 10120.0], "price_per_point": [47.0, 46.0]}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcresalemarket:AKA6542", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcresalemarket:AKA6623", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcstore:BC200-02-1010-2", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["active", "sale pending"]}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcstore:RV125-02-1202", "event": "price_change", "changes": {"price": [17500.0, 16250.0], "price_per_point": [140.0, 130.0]}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcstore:BW150-06-1216-2", "event": "new"}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcmarket:617826", "event": "new"}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcresalemarket:GF33382", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcresalemarket:GF33418", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["New", "Offer Accepted"]}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcstore:BW050-04-1214", "event": "gone", "last": {"price": 7250.0, "price_per_point": 145.0, "availability": "sold"}}
+{"t": "2026-12-17T15:57:25+00:00", "uid": "dvcstore:SS100-08-1116", "event": "gone", "last": {"price": 11000.0, "price_per_point": 110.0, "availability": "sold"}}
