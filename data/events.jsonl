@@ -9284,3 +9284,13 @@
 {"t": "2026-12-17T02:50:14+00:00", "uid": "dvcresalemarket:OK84472", "event": "gone", "last": {"price": 15750.0, "price_per_point": 105.0, "availability": "pending"}}
 {"t": "2026-12-17T02:50:14+00:00", "uid": "dvcresalemarket:SSA8729", "event": "gone", "last": {"price": 12500.0, "price_per_point": 125.0, "availability": "pending"}}
 {"t": "2026-12-17T02:50:14+00:00", "uid": "dvcsales:PV410", "event": "gone", "last": {"price": 24600.0, "price_per_point": 164.0, "availability": "available"}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcshop:AUL897AM", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["Subsidized Dues", "Sale Pending"]}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:617818", "event": "new"}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:616513", "event": "price_change", "changes": {"price": [5600.0, 5350.0], "price_per_point": [112.0, 107.0]}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcresalemarket:RRE2361", "event": "status_change", "changes": {"availability": ["available", "pending"], "status_raw": ["Reduced", "Offer Accepted"]}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcresalemarket:BLE3868", "event": "status_change", "changes": {"status_raw": ["Offer Accepted", "Sale Pending"]}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:615293", "event": "gone", "last": {"price": 15000.0, "price_per_point": 100.0, "availability": "available"}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:616888", "event": "gone", "last": {"price": 24600.0, "price_per_point": 164.0, "availability": "available"}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:617283", "event": "gone", "last": {"price": 9800.0, "price_per_point": 98.0, "availability": "available"}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:617647", "event": "gone", "last": {"price": 33990.0, "price_per_point": 103.0, "availability": "available"}}
+{"t": "2026-12-17T09:08:45+00:00", "uid": "dvcmarket:617675", "event": "gone", "last": {"price": 11500.0, "price_per_point": 92.0, "availability": "available"}}
