@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T21:42:00+00:00",
- "count": 3369,
+ "updated": "2026-12-25T01:56:45+00:00",
+ "count": 3371,
  "listings": [
   {
    "source": "buyandselldvc",
@@ -531,7 +531,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 39420.0,
     "broker": "Buy And Sell DVC",
     "also_on": "dvcmarket",
@@ -550,7 +550,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "buyandselldvc",
@@ -1105,7 +1105,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 22400.0,
     "broker": "Buy And Sell DVC",
     "also_on": "dvcmarket",
@@ -1124,7 +1124,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "buyandselldvc",
@@ -1163,7 +1163,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 16800.0,
     "broker": "Buy And Sell DVC",
     "also_on": "dvcmarket",
@@ -1182,7 +1182,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "buyandselldvc",
@@ -1279,7 +1279,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 22400.0,
     "broker": "Buy And Sell DVC",
     "closing_cost": 821.0
@@ -1297,7 +1297,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "buyandselldvc",
@@ -4793,7 +4793,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcbyresale",
@@ -5784,7 +5784,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 105.07,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "978ea33ddf5fc5a04e9c44b1edf1c306",
     "availability_from": "index",
@@ -5868,7 +5868,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 42.5,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 15:00:13",
     "sync_hash": "8488195d3ef927ae5e88d0b106929d6f",
     "availability_from": "index",
@@ -5942,15 +5942,15 @@
     "dvcmarket_source": "external",
     "closing_cost": 2055.0,
     "yearly_dues": 5934.0,
-    "days_on_market": 377,
+    "days_on_market": 378,
     "deal_score": 18,
     "star_rating": 3,
     "rvc_ppp": 118.0,
     "appraised_ppp": 102.55,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
-    "updated_at": "2026-12-23 23:00:10",
-    "sync_hash": "c7d85cacd5b7dda9c86383deb27941a3",
+    "synced_at": "2026-12-25 01:00:11",
+    "updated_at": "2026-12-24 23:00:09",
+    "sync_hash": "2110bdfd341a553c7eb1a3cbdb1d20f8",
     "availability_from": "index",
     "availability_years": [
      2026,
@@ -6024,7 +6024,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 119.1,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "985a82bae40744fc40b3c3690ac57438",
     "availability_from": "index",
@@ -6172,7 +6172,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 110.53,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "2b0cc673284af865e636a0d1f3c394dc",
     "availability_from": "index",
@@ -6249,7 +6249,7 @@
     "appraised_ppp": 83.5,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 09:00:09",
     "sync_hash": "5da9969a3e6091f951212870d56b7895",
     "availability_from": "index",
@@ -6579,7 +6579,7 @@
     "appraised_ppp": 84.05,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 11:00:10",
     "sync_hash": "74a9a01946f377a8cc9e500421b62cf5",
     "availability_from": "index",
@@ -6664,7 +6664,7 @@
     "appraised_ppp": 85.91,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 11:00:10",
     "sync_hash": "b09f481eb264e62c1a0f6bd096667410",
     "availability_from": "index",
@@ -6994,7 +6994,7 @@
     "appraised_ppp": 88.5,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "d34cfc3d57ce830daed30799f5480450",
     "availability_from": "index",
@@ -7159,7 +7159,7 @@
     "appraised_ppp": 83.91,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "c9ff9b11904fd9989f4b12d75eda967b",
     "availability_from": "index",
@@ -7244,7 +7244,7 @@
     "appraised_ppp": 82.88,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "ef380814e525199b76b7167c7e1cc623",
     "availability_from": "index",
@@ -7400,7 +7400,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 94.2,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "706bf1bfa202c109ca365b240f9b8171",
     "availability_from": "index",
@@ -7485,7 +7485,7 @@
     "appraised_ppp": 83.5,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "fc3c15f7ba39ff1b32720bd30a36c873",
     "availability_from": "index",
@@ -7815,7 +7815,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 110.03,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 12:00:10",
     "sync_hash": "3428c7d15bf3772c139eb885e6469209",
     "availability_from": "index",
@@ -7906,7 +7906,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 93.73,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 12:00:10",
     "sync_hash": "1827c4b9a008fd6a2cbc08c44a779b76",
     "availability_from": "index",
@@ -8070,7 +8070,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 93.91,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 12:00:10",
     "sync_hash": "e24a86917720867587ba2b3bf083c0b9",
     "availability_from": "index",
@@ -8239,7 +8239,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 95.51,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 12:00:10",
     "sync_hash": "a2114f1f7f76f7e81b2b82dc65d3b228",
     "availability_from": "index",
@@ -8320,7 +8320,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 111.96,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 12:00:10",
     "sync_hash": "dedeb020f23cb7d68afb5601942acfc2",
     "availability_from": "index",
@@ -8396,7 +8396,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 81.22,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 12:00:10",
     "sync_hash": "c24912801948d3cc0677d1096b99db4a",
     "availability_from": "index",
@@ -8476,7 +8476,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 115.5,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 12:00:10",
     "sync_hash": "5be68c00d814cc767c825a7e380a7407",
     "availability_from": "index",
@@ -10328,7 +10328,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 95.39,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "97eccbaa39e9a1f4e0cde650895c60a7",
     "availability_from": "index",
@@ -10408,7 +10408,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 111.0,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 09:00:09",
     "sync_hash": "918a947facfd98513ac9b840d578f753",
     "availability_from": "index",
@@ -10651,7 +10651,7 @@
     "rvc_ppp": 165.0,
     "appraised_ppp": 144.4,
     "resort_short_name": "Grand Floridian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "45cc2a537eb8c3a741e704217e2c54a5",
     "availability_from": "index",
@@ -13858,7 +13858,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 88.32,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "4a72b7d7fc8cda941be0a783833468c8",
     "availability_from": "index",
@@ -14729,7 +14729,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 112.46,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "aaf4b611871cbef70e07d9ff454eb898",
     "availability_from": "index",
@@ -14967,7 +14967,7 @@
     "rvc_ppp": 165.0,
     "appraised_ppp": 159.06,
     "resort_short_name": "Grand Floridian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "2c15f3a791e5f105fe2ecb0ba686ad2e",
     "availability_from": "index",
@@ -15052,7 +15052,7 @@
     "appraised_ppp": 76.56,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "4aa99a29825b0aaaa93cd6d4038e9c30",
     "availability_from": "index",
@@ -15386,7 +15386,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 87.52,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "8aceb3aaffe1566715e5ba9465e68449",
     "availability_from": "index",
@@ -16056,7 +16056,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 96.91,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "94f62b1e20ca6c05afd980436e8f8238",
     "availability_from": "index",
@@ -16140,7 +16140,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 45.93,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "b8e44e32bc20ac88b4fccc78b61bb1cb",
     "availability_from": "index",
@@ -17807,7 +17807,7 @@
     "appraised_ppp": 78.5,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "89a27cf57b22e3989c4444e8ddc1b7c5",
     "availability_from": "index",
@@ -17887,7 +17887,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 93.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "137a96aa5ec8c414710ffef1be33bf80",
     "availability_from": "index",
@@ -17972,7 +17972,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 98.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "f148d51af291d65e35e93bdf9ae6e6bd",
     "availability_from": "index",
@@ -19799,7 +19799,7 @@
     "rvc_ppp": 99.0,
     "appraised_ppp": 91.5,
     "resort_short_name": "Boulder Ridge",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "6c18e47a002d125457fe6d3ecb0000c9",
     "availability_from": "index",
@@ -19879,7 +19879,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 88.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "c5737c574840d34579fdf857d769981e",
     "availability_from": "index",
@@ -21031,7 +21031,7 @@
     "appraised_ppp": 86.24,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "a001036effd5b1122dd5f9963839194a",
     "availability_from": "index",
@@ -21374,7 +21374,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 174.69,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "382e247be346b6f9ed0143d0ab165db9",
     "availability_from": "index",
@@ -22041,7 +22041,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 46.67,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "c87d71b5fcb75ecc5f8ac3670bc52e75",
     "availability_from": "index",
@@ -22130,7 +22130,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 47.0,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "6d1ca3aa9be68fe14b0e3144623abe7d",
     "availability_from": "index",
@@ -22708,7 +22708,7 @@
     "rvc_ppp": 148.0,
     "appraised_ppp": 135.5,
     "resort_short_name": "Disneyland Hotel",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "827d146334466077e2f990dea1606792",
     "availability_from": "index",
@@ -23445,7 +23445,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 90.5,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "f544419b59ca66f1f454bba6ba41f8ef",
     "availability_from": "index",
@@ -26915,7 +26915,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 115.5,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "c5721f4086a4033af3e0b28a1eaf015a",
     "availability_from": "index",
@@ -27179,7 +27179,7 @@
     "rvc_ppp": 143.0,
     "appraised_ppp": 141.67,
     "resort_short_name": "Copper Creek",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "04ac3f456344e53e41588aa48ba112c6",
     "availability_from": "index",
@@ -27756,7 +27756,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 91.88,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "ad4ffd3bfe80c3a97e6ea1482c164a97",
     "availability_from": "index",
@@ -27916,7 +27916,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 105.5,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "e8eb21b0ee71cae72d33a5f067b0eac1",
     "availability_from": "index",
@@ -28488,7 +28488,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 45.03,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "74350c7ddd32ce07c4494a38bbe9d198",
     "availability_from": "index",
@@ -28985,7 +28985,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 84.25,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "2cc86146211ee25931126bf40f10141d",
     "availability_from": "index",
@@ -29229,7 +29229,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 114.13,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "9d7e2dce47dcedb85c0ecfd33caf3aad",
     "availability_from": "index",
@@ -29646,7 +29646,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 47.3,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "a1400f7a59216c9e3651db97253d743e",
     "availability_from": "index",
@@ -29889,7 +29889,7 @@
     "appraised_ppp": 78.62,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "216bf1a3f51a1967e37bbbd225af7aa6",
     "availability_from": "index",
@@ -29969,7 +29969,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 94.41,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "dde4accd9fd82304b07ea00754390143",
     "availability_from": "index",
@@ -30376,7 +30376,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 90.76,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "f213cac7f71275d4136a6b24885f0429",
     "availability_from": "index",
@@ -30948,7 +30948,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 115.86,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "34888dfef5b9e29cd3ed43f7d59cfb32",
     "availability_from": "index",
@@ -30975,7 +30975,7 @@
      "status_raw": "active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcmarket",
@@ -31325,7 +31325,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 41.6,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "9ff236af42cf234bb700ed37b73b26d9",
     "availability_from": "index",
@@ -31420,7 +31420,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 37.44,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "8694b732693962a6e2d8abc788edf26e",
     "availability_from": "index",
@@ -31511,7 +31511,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 83.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "ac7549d7d966a128fd9a78e2eff64f8c",
     "availability_from": "index",
@@ -31601,7 +31601,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 103.76,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "5cceb91f0938eddcdddb19ba86fbc82c",
     "availability_from": "index",
@@ -32282,7 +32282,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 128.17,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "1be1dbf313e52eda50eefc1f80529469",
     "availability_from": "index",
@@ -32868,7 +32868,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 93.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "1537fc9301e96de8f5c4b8cf307b94d5",
     "availability_from": "index",
@@ -33508,7 +33508,7 @@
     "rvc_ppp": 137.0,
     "appraised_ppp": 119.19,
     "resort_short_name": "Beach Club",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "91fd49e4eb724013629b45815dfafc46",
     "availability_from": "index",
@@ -33697,7 +33697,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 104.48,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "61136f63eed2222d373e062f4b7776a1",
     "availability_from": "index",
@@ -33724,7 +33724,7 @@
      "status_raw": "active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcmarket",
@@ -33945,7 +33945,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 127.5,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "0d929ded6e76508635bb718b6d11f7a4",
     "availability_from": "index",
@@ -34106,7 +34106,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 127.5,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "5e449a4b86a5475d863b7edc99439692",
     "availability_from": "index",
@@ -34186,7 +34186,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 120.43,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "14249d4424ee37064e7c7053815048ef",
     "availability_from": "index",
@@ -34847,7 +34847,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 111.06,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "f7e90ddee148b1a64bb41c2f7922a94c",
     "availability_from": "index",
@@ -35173,7 +35173,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 132.5,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "9395654e330daea483eebecec93d60ee",
     "availability_from": "index",
@@ -35656,7 +35656,7 @@
     "rvc_ppp": 165.0,
     "appraised_ppp": 157.5,
     "resort_short_name": "Grand Floridian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "8c2d7e2e9695671a2010703d0137504f",
     "availability_from": "index",
@@ -37225,7 +37225,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 165.38,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "3c0df6a346b2e616ea9388c71a9ec05a",
     "availability_from": "index",
@@ -37309,7 +37309,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 163.5,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "71c9d6b9f6bbf9f39d22c4984c4d22e0",
     "availability_from": "index",
@@ -37389,7 +37389,7 @@
     "rvc_ppp": 250.0,
     "appraised_ppp": 250.16,
     "resort_short_name": "Grand Californian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "b8b0a2bad89f957e35f5ef4b905ba298",
     "availability_from": "index",
@@ -38710,7 +38710,7 @@
     "appraised_ppp": 89.2,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "521adb1d9dcd35ec3ec43cae7e63a8ce",
     "availability_from": "index",
@@ -38795,7 +38795,7 @@
     "appraised_ppp": 85.5,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "ce8c68257fa87481bcfd62735556b10e",
     "availability_from": "index",
@@ -39037,7 +39037,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 155.2,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "aa1202d4238fc3e68b47e86ec9212bfe",
     "availability_from": "index",
@@ -39203,7 +39203,7 @@
     "rvc_ppp": 64.0,
     "appraised_ppp": 51.97,
     "resort_short_name": "Hilton Head",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "84a229f3b2d85a0b7adf362fb17bd612",
     "availability_from": "index",
@@ -41146,7 +41146,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 101.38,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "e62869cee2e1c4010c228b320dfa3898",
     "availability_from": "index",
@@ -41234,7 +41234,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 41.5,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "4e1f621cd171ea99f80a0705a8cde4ce",
     "availability_from": "index",
@@ -41401,7 +41401,7 @@
     "appraised_ppp": 83.5,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "8ec0439ca4317d8ef1b916fb5bf733bb",
     "availability_from": "index",
@@ -41576,7 +41576,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 104.75,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "10b0796c1a0b9ca781e17145460e9756",
     "availability_from": "index",
@@ -41652,7 +41652,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 101.84,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "777adb0cb627e1c7c90f2660fa2fb43d",
     "availability_from": "index",
@@ -43547,7 +43547,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 93.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "fc29ac0867823e2dc649b278bbe2e921",
     "availability_from": "index",
@@ -43888,7 +43888,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 110.7,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "f7dba9d25b7f908d4df54d712b42c7f5",
     "availability_from": "index",
@@ -43973,7 +43973,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 168.5,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "966af1662fe43af2371ccb2815c8d543",
     "availability_from": "index",
@@ -44141,7 +44141,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 100.5,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "e4152f3e311d522a1bd6764b825dda8e",
     "availability_from": "index",
@@ -44471,7 +44471,7 @@
     "appraised_ppp": 75.93,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "8bc90e7e682dfa1f7b5b18f9c9831e47",
     "availability_from": "index",
@@ -48519,7 +48519,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 164.39,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "cab5ab5526228d4ff5c5c1eea41d5561",
     "availability_from": "index",
@@ -49028,7 +49028,7 @@
     "rvc_ppp": 64.0,
     "appraised_ppp": 56.12,
     "resort_short_name": "Hilton Head",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "03c1f90de09cf376d1adcae97f4e58d7",
     "availability_from": "index",
@@ -49755,7 +49755,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 146.67,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "7d0b2638e1d7c4053ccad78d26810903",
     "availability_from": "index",
@@ -49993,7 +49993,7 @@
     "rvc_ppp": 137.0,
     "appraised_ppp": 127.86,
     "resort_short_name": "Beach Club",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "64f72dbccb3184f98670cfaa8e6e523c",
     "availability_from": "index",
@@ -50730,7 +50730,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 120.5,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "9aeb4504ce855ca4928e24ed1ee43868",
     "availability_from": "index",
@@ -51300,7 +51300,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 114.96,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "69d269ab8a84010194b439123a2883cc",
     "availability_from": "index",
@@ -51798,7 +51798,7 @@
     "rvc_ppp": 137.0,
     "appraised_ppp": 138.2,
     "resort_short_name": "Beach Club",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "a8b3c1529197145c5b4d47784805358f",
     "availability_from": "index",
@@ -51967,7 +51967,7 @@
     "appraised_ppp": 89.23,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "48f488582d147e9901fd9dee6ec2fc02",
     "availability_from": "index",
@@ -52220,7 +52220,7 @@
     "rvc_ppp": 99.0,
     "appraised_ppp": 96.5,
     "resort_short_name": "Boulder Ridge",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "ac11ca9e47dec61f6c6ad77c1103f74b",
     "availability_from": "index",
@@ -52300,7 +52300,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 100.5,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "00d54331dcba7d361c940a2be7ff13ee",
     "availability_from": "index",
@@ -53193,7 +53193,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 103.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "14af922ea9381980c69ac9290303f643",
     "availability_from": "index",
@@ -53225,6 +53225,87 @@
     }
    ],
    "detail_at": "2026-12-23T21:54:54+00:00"
+  },
+  {
+   "source": "dvcmarket",
+   "listing_id": "616941",
+   "url": "https://dvcmarket.com/dvc-resale/saratoga-springs/140-points/616941",
+   "resort_raw": "Disney's Saratoga Springs Resort",
+   "resort": "ssr",
+   "points": 140,
+   "price": 15960.0,
+   "price_per_point": 114.0,
+   "use_year": 3,
+   "status_raw": "active",
+   "availability": "available",
+   "date_listed": "2026-11-12",
+   "points_available": [
+    {
+     "uy": "2026-03",
+     "points": 0,
+     "banked": 0
+    },
+    {
+     "uy": "2027-03",
+     "points": 280,
+     "banked": 140
+    },
+    {
+     "uy": "2028-03",
+     "points": 140,
+     "banked": 0
+    }
+   ],
+   "availability_text": "2026-03: 0 | 2027-03: 280 | 2028-03: 140",
+   "dues_terms": "$9.67/pt, $1,353.80/yr",
+   "dues_per_point": 9.67,
+   "subsidized_dues": null,
+   "expiration": null,
+   "detail_fetched": true,
+   "extra": {
+    "broker": "DVC Resale Experts",
+    "broker_key": "dvcresaleexperts",
+    "broker_url": "https://www.dvcresaleexperts.com/dvc-listing/ssr62703-march-140",
+    "broker_listing_id": "ssr62703-march-140",
+    "dvcmarket_listing_id": "dvcs-ext-17105",
+    "dvcmarket_source": "external",
+    "closing_cost": 781.0,
+    "yearly_dues": 1353.8,
+    "days_on_market": 42,
+    "deal_score": 29,
+    "star_rating": 3,
+    "rvc_ppp": 103.0,
+    "appraised_ppp": 105.5,
+    "resort_short_name": "Saratoga Springs",
+    "synced_at": "2026-12-25 01:00:11",
+    "updated_at": "2026-12-24 02:00:11",
+    "sync_hash": "eacbae5a883bdc71833eb9ed4d906649",
+    "availability_from": "index",
+    "availability_years": [
+     2026,
+     2027,
+     2028
+    ],
+    "via_aggregator": true,
+    "aggregator_only": true,
+    "schema_availability": "InStock",
+    "total_due_at_closing": 18594.8,
+    "contract_point_status": "Full points"
+   },
+   "uid": "dvcmarket:616941",
+   "active": true,
+   "stale": false,
+   "first_seen": "2026-12-25T01:56:45+00:00",
+   "history": [
+    {
+     "t": "2026-12-25T01:56:45+00:00",
+     "price": 15960.0,
+     "price_per_point": 114.0,
+     "availability": "available",
+     "status_raw": "active"
+    }
+   ],
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcmarket",
@@ -56777,7 +56858,7 @@
     "rvc_ppp": 64.0,
     "appraised_ppp": 69.29,
     "resort_short_name": "Hilton Head",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "1b9054bde5e26f3adc3240c67d49579b",
     "availability_from": "index",
@@ -57519,7 +57600,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 94.44,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "dca19404d65267a987513b792b28be02",
     "availability_from": "index",
@@ -57932,7 +58013,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 159.3,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 04:00:09",
     "sync_hash": "9a7bd5d0a020bbb232f90b586ecafdcc",
     "availability_from": "index",
@@ -58012,7 +58093,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 127.5,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "8907b1cc99452134639ed8cd46778bf6",
     "availability_from": "index",
@@ -58422,7 +58503,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 46.5,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "8003ca0cc37606479b6509f4d1d46083",
     "availability_from": "index",
@@ -58502,7 +58583,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 46.5,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "4de3c63cfc2d770c352b7f9bdb5522e4",
     "availability_from": "index",
@@ -58582,7 +58663,7 @@
     "rvc_ppp": 99.0,
     "appraised_ppp": 91.02,
     "resort_short_name": "Boulder Ridge",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "3fbb226aded4bdef645013ec474780d4",
     "availability_from": "index",
@@ -58666,7 +58747,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 113.36,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "f59308ada09872ebe046ffb75481b6dd",
     "availability_from": "index",
@@ -58742,7 +58823,7 @@
     "rvc_ppp": 143.0,
     "appraised_ppp": 137.49,
     "resort_short_name": "Copper Creek",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "e91850b02fcd08e843266472a5f8fb7b",
     "availability_from": "index",
@@ -59393,7 +59474,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 161.75,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "491cd24cf13d9ff600aab6c51f18e45a",
     "availability_from": "index",
@@ -59874,7 +59955,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 93.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "9c7f36e6f78979520e1232b6aaf007a8",
     "availability_from": "index",
@@ -60036,7 +60117,7 @@
     "appraised_ppp": 88.41,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "cd71947c82107153875c95f069762bd0",
     "availability_from": "index",
@@ -60116,7 +60197,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 119.55,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "19bc3e3865cd64a85275ab9c840bcc5c",
     "availability_from": "index",
@@ -60354,7 +60435,7 @@
     "rvc_ppp": 143.0,
     "appraised_ppp": 145.5,
     "resort_short_name": "Copper Creek",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "294657787e030cce495df9b12c53671f",
     "availability_from": "index",
@@ -61090,7 +61171,7 @@
     "rvc_ppp": 137.0,
     "appraised_ppp": 127.26,
     "resort_short_name": "Beach Club",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "8982a8a541108ef601bdf2e7dd120383",
     "availability_from": "index",
@@ -61170,7 +61251,7 @@
     "rvc_ppp": 64.0,
     "appraised_ppp": 61.5,
     "resort_short_name": "Hilton Head",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "694e060ab551761f77cabf0515045b69",
     "availability_from": "index",
@@ -61250,7 +61331,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 110.6,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "cb7ffd3d6d5d0a5a6bb44c56370601b1",
     "availability_from": "index",
@@ -61736,7 +61817,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 101.0,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "83d91382b62c914569f40856304cf79c",
     "availability_from": "index",
@@ -61820,7 +61901,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 95.5,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "59d184b469b5b6fe16617c63b43b1df0",
     "availability_from": "index",
@@ -61900,7 +61981,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 110.5,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "7e179f40be678bf957cf81a85c2bfffd",
     "availability_from": "index",
@@ -61986,7 +62067,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 100.95,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 09:00:09",
     "sync_hash": "61edfb8962a0f59089bc910e89912ac0",
     "availability_from": "index",
@@ -62156,7 +62237,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 106.72,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "0c17c7f665fd904387fa5831949cf844",
     "availability_from": "index",
@@ -62232,7 +62313,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 110.5,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "b7e21231635d07fdf48935237939e7b4",
     "availability_from": "index",
@@ -62304,7 +62385,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 100.5,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "b035f8007fe68309a558ced7bcaae904",
     "availability_from": "index",
@@ -62553,7 +62634,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 167.9,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "1c35ca9ded56d916e0565be840171d28",
     "availability_from": "index",
@@ -62875,7 +62956,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 100.5,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "8687ce27f7d070b2db2de9b25b605114",
     "availability_from": "index",
@@ -62955,7 +63036,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 107.63,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "314fa619d5472c3bd3551af08a636867",
     "availability_from": "index",
@@ -63191,7 +63272,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 110.66,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "86b49908d9600e8d07337099b65080f0",
     "availability_from": "index",
@@ -63267,7 +63348,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 100.3,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "402ec7553333d2f433a626963b33af2b",
     "availability_from": "index",
@@ -63347,7 +63428,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 115.2,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "0438ae64a7950534133ddb30450af18b",
     "availability_from": "index",
@@ -63575,7 +63656,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 98.21,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 04:00:09",
     "sync_hash": "85b4c3a45711313983c74bc788468266",
     "availability_from": "index",
@@ -64690,7 +64771,7 @@
     "rvc_ppp": 64.0,
     "appraised_ppp": 61.5,
     "resort_short_name": "Hilton Head",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "3b92053f0ef07f4b9d8264093508c212",
     "availability_from": "index",
@@ -64852,7 +64933,7 @@
     "rvc_ppp": 148.0,
     "appraised_ppp": 145.5,
     "resort_short_name": "Disneyland Hotel",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "9f6ae137f5edf8187978d112598bad79",
     "availability_from": "index",
@@ -64928,7 +65009,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 117.43,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "0d44929fb6a4116ed24b88de00f9992a",
     "availability_from": "index",
@@ -65009,7 +65090,7 @@
     "appraised_ppp": 88.5,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "caa8ce7429135274be46b37e0d72ff00",
     "availability_from": "index",
@@ -65164,7 +65245,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 95.5,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "ce7e0ff2485f48b57e461e53c693cb88",
     "availability_from": "index",
@@ -65191,7 +65272,7 @@
      "status_raw": "active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcmarket",
@@ -65484,7 +65565,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 98.28,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "03e28e1081da5d8dbc0754888b9840fd",
     "availability_from": "index",
@@ -65572,7 +65653,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 93.5,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "72c23c3e1b45f4b43b6adfeb3be1a0f9",
     "availability_from": "index",
@@ -65737,7 +65818,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 100.94,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "25443e24d830578ed6f1193b5695ce25",
     "availability_from": "index",
@@ -66049,7 +66130,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 95.8,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "dc38e60e7e71453f5cfc4d9427ac237c",
     "availability_from": "index",
@@ -66129,7 +66210,7 @@
     "rvc_ppp": 96.0,
     "appraised_ppp": 94.85,
     "resort_short_name": "Aulani",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "76b4b8c0429d3273e8eb51cd0d8227b0",
     "availability_from": "index",
@@ -66209,7 +66290,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 101.9,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "8749193dc00d9567b37d3aedd4227ab0",
     "availability_from": "index",
@@ -66290,7 +66371,7 @@
     "appraised_ppp": 75.92,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "9391e4a8b45ed56fd6fade277a66d35a",
     "availability_from": "index",
@@ -66447,7 +66528,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 48.43,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "2a5efbfbbdec32a4ab250c7e2c685079",
     "availability_from": "index",
@@ -66527,7 +66608,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 45.03,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "f19043aa3e88860bb405777b6c06a84a",
     "availability_from": "index",
@@ -66607,7 +66688,7 @@
     "rvc_ppp": 49.0,
     "appraised_ppp": 47.15,
     "resort_short_name": "Vero Beach",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "4b5fcb3565f36a569e2c0e6d80a177e9",
     "availability_from": "index",
@@ -66687,7 +66768,7 @@
     "rvc_ppp": 64.0,
     "appraised_ppp": 61.58,
     "resort_short_name": "Hilton Head",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "ea51a4aeb6d7cc658158e9dbc8375441",
     "availability_from": "index",
@@ -66768,7 +66849,7 @@
     "appraised_ppp": 78.27,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "6eaea3d782e3622f3681d7ae2cb4d4c8",
     "availability_from": "index",
@@ -67011,7 +67092,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 100.49,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "03548b5f47926277c502274521603613",
     "availability_from": "index",
@@ -67091,7 +67172,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 115.2,
     "resort_short_name": "Riviera",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "6563687e9758963c347a07195930b940",
     "availability_from": "index",
@@ -67248,7 +67329,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 129.45,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "48d95be9e6c3fce05276af7353eb29ca",
     "availability_from": "index",
@@ -67328,7 +67409,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 121.85,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "4d7bef479bc96652986ca508d71e8d3d",
     "availability_from": "index",
@@ -67489,7 +67570,7 @@
     "rvc_ppp": 118.0,
     "appraised_ppp": 116.96,
     "resort_short_name": "BoardWalk",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "99a79573b3fb8477b1b2b0e9af636a85",
     "availability_from": "index",
@@ -67569,7 +67650,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 101.36,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "768a823ade515e82717eef61937c4ece",
     "availability_from": "index",
@@ -67645,7 +67726,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 97.3,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "e4ead5d03ea77c6295d7fe622f083854",
     "availability_from": "index",
@@ -67725,7 +67806,7 @@
     "rvc_ppp": 99.0,
     "appraised_ppp": 95.8,
     "resort_short_name": "Boulder Ridge",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "c737bac79ae620673896a3ff8b8c3bed",
     "availability_from": "index",
@@ -67805,7 +67886,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 100.75,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "da28b7186f77eb9d23e1b314fbec7222",
     "availability_from": "index",
@@ -67885,7 +67966,7 @@
     "rvc_ppp": 64.0,
     "appraised_ppp": 62.88,
     "resort_short_name": "Hilton Head",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "ffc5b914b7ba94d54e8bd51e5e6ca968",
     "availability_from": "index",
@@ -68045,7 +68126,7 @@
     "appraised_ppp": 87.47,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "e633353e9c5c85fbd011fa4c548305d3",
     "availability_from": "index",
@@ -68126,7 +68207,7 @@
     "appraised_ppp": 83.59,
     "resort_short_name": "OKW(42)",
     "okw_2057": false,
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "62350cbbe31ef859fec0ed8ff7b107d0",
     "availability_from": "index",
@@ -68364,7 +68445,7 @@
     "rvc_ppp": 165.0,
     "appraised_ppp": 165.7,
     "resort_short_name": "Grand Floridian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "6798e45e9dc0638d86d442874b1820b9",
     "availability_from": "index",
@@ -68687,7 +68768,7 @@
     "rvc_ppp": 135.0,
     "appraised_ppp": 132.5,
     "resort_short_name": "Bay Lake Tower",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 16:00:16",
     "sync_hash": "134c7414246dcffd2fad1d5d46b6ac88",
     "availability_from": "index",
@@ -68848,7 +68929,7 @@
     "rvc_ppp": 64.0,
     "appraised_ppp": 59.67,
     "resort_short_name": "Hilton Head",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "2c996f55b49a91fbd1a6786eedfa3997",
     "availability_from": "index",
@@ -68928,7 +69009,7 @@
     "rvc_ppp": 166.0,
     "appraised_ppp": 168.5,
     "resort_short_name": "Polynesian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "8eec0d9f821e4e06bee35af9097d17ce",
     "availability_from": "index",
@@ -69089,7 +69170,7 @@
     "rvc_ppp": 99.0,
     "appraised_ppp": 97.83,
     "resort_short_name": "Boulder Ridge",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "492473e1e7074e251bb06e2fea38e586",
     "availability_from": "index",
@@ -69247,7 +69328,7 @@
     "rvc_ppp": 99.0,
     "appraised_ppp": 95.63,
     "resort_short_name": "Boulder Ridge",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "be0862264a8845558bb3e5d5c960f8db",
     "availability_from": "index",
@@ -69327,7 +69408,7 @@
     "rvc_ppp": 165.0,
     "appraised_ppp": 164.88,
     "resort_short_name": "Grand Floridian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 14:00:09",
     "sync_hash": "086bbe5fc6be9f75b7535983d22b57f8",
     "availability_from": "index",
@@ -69403,7 +69484,7 @@
     "rvc_ppp": 103.0,
     "appraised_ppp": 100.5,
     "resort_short_name": "Saratoga Springs",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "af575c1e661ce3a0f5cc24144e58a468",
     "availability_from": "index",
@@ -69483,7 +69564,7 @@
     "rvc_ppp": 108.0,
     "appraised_ppp": 110.3,
     "resort_short_name": "Animal Kingdom",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 02:00:11",
     "sync_hash": "f76e8999a6c02b32cccf6d183856462b",
     "availability_from": "index",
@@ -69563,7 +69644,7 @@
     "rvc_ppp": 99.0,
     "appraised_ppp": 101.5,
     "resort_short_name": "Boulder Ridge",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 07:00:09",
     "sync_hash": "87840d1758bf54c9cd200e1399adc774",
     "availability_from": "index",
@@ -69643,7 +69724,7 @@
     "rvc_ppp": 165.0,
     "appraised_ppp": 167.5,
     "resort_short_name": "Grand Floridian",
-    "synced_at": "2026-12-24 21:00:10",
+    "synced_at": "2026-12-25 01:00:11",
     "updated_at": "2026-12-24 07:00:09",
     "sync_hash": "f68197d3e0eef133c7e0e3931c5752c4",
     "availability_from": "index",
@@ -73710,7 +73791,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "savings_vs_direct": 52850.0,
     "also_on": "dvcmarket",
     "annual_dues_total": 3433.5,
@@ -74390,7 +74471,7 @@
    "expiration": 2060,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 33075.0,
     "also_on": "dvcmarket",
     "annual_dues_total": 1966.5,
@@ -74416,7 +74497,7 @@
      "status_raw": "Reduced"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresaleexperts",
@@ -74579,7 +74660,7 @@
    "expiration": 2060,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "savings_vs_direct": 67950.0,
     "also_on": "dvcmarket",
     "annual_dues_total": 3933.0,
@@ -75941,7 +76022,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "savings_vs_direct": 26180.0,
     "also_on": "dvcmarket",
     "annual_dues_total": 2127.4,
@@ -76124,7 +76205,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "savings_vs_direct": 20532.0,
     "also_on": "dvcmarket",
     "annual_dues_total": 1682.58,
@@ -78753,7 +78834,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 15960.0,
     "also_on": "dvcmarket",
     "annual_dues_total": 1569.4,
@@ -78773,7 +78854,7 @@
      "status_raw": "New"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresaleexperts",
@@ -79506,7 +79587,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 1900.0,
     "also_on": "dvcmarket",
     "annual_dues_total": 280.25,
@@ -79534,7 +79615,7 @@
      "status_raw": "Extended"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresaleexperts",
@@ -82295,7 +82376,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 8900.0,
     "duplicates": [
      "dvcresalemarket:SS28829"
@@ -82322,7 +82403,7 @@
      "price_per_point": 116.0
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresaleexperts",
@@ -83269,7 +83350,7 @@
     "caf": 500.0
    },
    "uid": "dvcresaleexperts:SSR62703",
-   "active": true,
+   "active": false,
    "stale": false,
    "first_seen": "2026-11-11T23:32:16+00:00",
    "history": [
@@ -83281,7 +83362,8 @@
      "status_raw": "Double Points"
     }
    ],
-   "detail_at": "2026-12-24T09:19:11+00:00"
+   "detail_at": "2026-12-24T09:19:11+00:00",
+   "gone_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresaleexperts",
@@ -83715,7 +83797,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 26000.0,
     "also_on": "dvcmarket",
     "annual_dues_total": 2297.5,
@@ -83735,7 +83817,7 @@
      "status_raw": "New"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresaleexperts",
@@ -86356,15 +86438,18 @@
     }
    ],
    "availability_text": "2026: 0 | 2027: 273 | 2028: 385",
-   "dues_terms": null,
-   "dues_per_point": null,
+   "dues_terms": "Not stated; negotiable in offer (Buyer Pays / Seller Pays / Pro-rate on available points)",
+   "dues_per_point": 9.02,
    "subsidized_dues": null,
    "expiration": 2068,
-   "detail_fetched": false,
+   "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "savings_vs_direct": 43890.0,
-    "also_on": "dvcmarket"
+    "also_on": "dvcmarket",
+    "annual_dues_total": 3472.7,
+    "closing_cost": 1172.0,
+    "caf": 500.0
    },
    "uid": "dvcresaleexperts:WCC03248",
    "active": true,
@@ -86378,7 +86463,8 @@
      "availability": "available",
      "status_raw": "New"
     }
-   ]
+   ],
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresaleexperts",
@@ -87177,7 +87263,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "1/17/2027",
     "closing_cost": 1029.0
@@ -87243,7 +87329,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "5/15/2027",
     "closing_cost": 989.0
@@ -87383,7 +87469,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "can_close_after": "12/11/2026",
     "closing_cost": 809.0
    },
@@ -87404,7 +87490,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -88552,7 +88638,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "3/26/2027",
     "closing_cost": 809.0
@@ -88619,7 +88705,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "3/25/2027",
     "closing_cost": 899.0
@@ -88733,7 +88819,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "1/20/2027",
     "closing_cost": 989.0
@@ -89467,7 +89553,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "closing_cost": 839.0
    },
    "uid": "dvcresalemarket:AK36531",
@@ -89526,7 +89612,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "closing_cost": 849.0
    },
    "uid": "dvcresalemarket:AK36532",
@@ -89546,7 +89632,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -89585,7 +89671,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "closing_cost": 839.0
    },
    "uid": "dvcresalemarket:AK36533",
@@ -89605,7 +89691,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -89821,7 +89907,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 1199.0
    },
@@ -90246,7 +90332,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 679.0
    },
@@ -90427,7 +90513,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 1119.0
    },
@@ -90487,7 +90573,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "4/3/2027",
     "closing_cost": 899.0
@@ -90609,7 +90695,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "4/3/2027",
     "closing_cost": 919.0
@@ -90670,7 +90756,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 809.0
    },
@@ -90907,7 +90993,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "duplicates": [
      "dvcresalemarket:AK86474"
@@ -90927,7 +91013,7 @@
      "status_raw": "New"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -90966,7 +91052,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 829.0
    },
@@ -90987,7 +91073,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -91026,7 +91112,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "can_close_after": "1/10/2027",
     "closing_cost": 809.0
    },
@@ -91043,7 +91129,7 @@
      "status_raw": "New"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -91495,7 +91581,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 899.0
    },
@@ -91763,12 +91849,12 @@
    "use_year": 10,
    "status_raw": "BONUS! FULL POINTS FOR 2026 WITH NO DUES!",
    "availability": "available",
-   "date_listed": null,
+   "date_listed": "2026-12-24",
    "points_available": [
     {
      "uy": "2026-10",
      "points": 200,
-     "banked": 0
+     "banked": 100
     },
     {
      "uy": "2027-10",
@@ -91781,14 +91867,15 @@
      "banked": 0
     }
    ],
-   "availability_text": null,
-   "dues_terms": null,
-   "dues_per_point": null,
+   "availability_text": "October 2026 - 200 points\nOctober 2027 - 100 points\nOctober 2028 - 100 points\nThere are currently 200 points (100 points banked from Oct. 2025 & 100 points from Oct. 2026) + 100 points coming Oct. 2027 + 100 points coming Oct. 2028 + 100 points coming Oct. 2029",
+   "dues_terms": "Buyer Pays 2027 Annual Dues at closing ($1,057)",
+   "dues_per_point": 10.57,
    "subsidized_dues": null,
-   "expiration": null,
-   "detail_fetched": false,
+   "expiration": 2057,
+   "detail_fetched": true,
    "extra": {
-    "availability_from": "index"
+    "availability_from": "detail",
+    "closing_cost": 839.0
    },
    "uid": "dvcresalemarket:AK86648",
    "active": true,
@@ -91802,7 +91889,8 @@
      "availability": "available",
      "status_raw": "BONUS! FULL POINTS FOR 2026 WITH NO DUES!"
     }
-   ]
+   ],
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -92030,7 +92118,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "4/29/2027",
     "closing_cost": 1179.0
@@ -92093,7 +92181,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "duplicates": [
      "dvcstore:AK100-12-1021-2"
     ],
@@ -92820,7 +92908,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 829.0
    },
@@ -92837,7 +92925,7 @@
      "status_raw": "New"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -93184,7 +93272,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "closing_cost": 969.0
    },
    "uid": "dvcresalemarket:AKB6469",
@@ -93239,7 +93327,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "closing_cost": 1049.0
    },
    "uid": "dvcresalemarket:AKB6470",
@@ -93607,7 +93695,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 679.0
    },
@@ -93640,7 +93728,7 @@
      "status_raw": "Small Contract"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -93735,7 +93823,7 @@
     "availability_from": "index"
    },
    "uid": "dvcresalemarket:AKB6617",
-   "active": true,
+   "active": false,
    "stale": false,
    "first_seen": "2026-12-12T17:59:36+00:00",
    "history": [
@@ -93750,7 +93838,8 @@
      "t": "2026-12-16T14:58:54+00:00",
      "status_raw": "Sale Pending"
     }
-   ]
+   ],
+   "gone_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -95318,7 +95407,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 889.0
    },
@@ -95335,7 +95424,7 @@
      "status_raw": "New"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -101129,7 +101218,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 919.0
    },
@@ -101598,7 +101687,7 @@
     "availability_from": "index"
    },
    "uid": "dvcresalemarket:BC82616",
-   "active": true,
+   "active": false,
    "stale": false,
    "first_seen": "2026-12-05T23:22:22+00:00",
    "history": [
@@ -101618,7 +101707,8 @@
      "t": "2026-12-16T22:36:50+00:00",
      "status_raw": "Sale Pending"
     }
-   ]
+   ],
+   "gone_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -101828,7 +101918,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 1159.0
    },
@@ -101851,7 +101941,7 @@
      "status_raw": "Reduced"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -103289,7 +103379,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 1029.0
    },
@@ -104421,7 +104511,7 @@
    "use_year": 3,
    "status_raw": "Holiday Bonus Savings, Get an Additional $500 Off Now!",
    "availability": "available",
-   "date_listed": null,
+   "date_listed": "2026-12-23",
    "points_available": [
     {
      "uy": "2026-03",
@@ -104439,15 +104529,16 @@
      "banked": 0
     }
    ],
-   "availability_text": null,
-   "dues_terms": null,
-   "dues_per_point": null,
+   "availability_text": "March 2026 - 0 points\nMarch 2027 - 10 points\nMarch 2028 - 160 points\nThere are 10 points coming March 2027 + 160 points coming March 2028 + 160 points coming March 2029",
+   "dues_terms": "Buyer Pays prorated 2027 Annual Dues on 10 points at closing ($92)",
+   "dues_per_point": 9.14,
    "subsidized_dues": null,
-   "expiration": null,
-   "detail_fetched": false,
+   "expiration": 2060,
+   "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
-    "also_on": "dvcmarket"
+    "availability_from": "detail",
+    "also_on": "dvcmarket",
+    "closing_cost": 919.0
    },
    "uid": "dvcresalemarket:BL23905",
    "active": true,
@@ -104461,7 +104552,8 @@
      "availability": "available",
      "status_raw": "Holiday Bonus Savings, Get an Additional $500 Off Now!"
     }
-   ]
+   ],
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -104686,7 +104778,7 @@
    "expiration": 2060,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "closing_cost": 909.0
    },
    "uid": "dvcresalemarket:BL33797",
@@ -104712,7 +104804,7 @@
      "status_raw": "Reduced"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -111370,7 +111462,7 @@
    "use_year": 10,
    "status_raw": "Holiday Bonus Savings, Get an Additional $500 Off Now!",
    "availability": "available",
-   "date_listed": null,
+   "date_listed": "2026-12-23",
    "points_available": [
     {
      "uy": "2026-10",
@@ -111388,14 +111480,15 @@
      "banked": 0
     }
    ],
-   "availability_text": null,
-   "dues_terms": null,
-   "dues_per_point": null,
+   "availability_text": "October 2026 - 204 points\nOctober 2027 - 6 points\nOctober 2028 - 210 points\nThere are currently 204 points (These 204 points were borrowed into Oct. 2026 from the Oct. 2027 Use Year & ZERO points remain from the Oct. 2026 allotment) + 6 points coming Oct. 2027 + 210 points coming Oct. 2028 + 210 points coming Oct. 2029",
+   "dues_terms": "Buyer Pays prorated 2027 Annual Dues on 6 points at closing ($61)",
+   "dues_per_point": 10.01,
    "subsidized_dues": null,
-   "expiration": null,
-   "detail_fetched": false,
+   "expiration": 2042,
+   "detail_fetched": true,
    "extra": {
-    "availability_from": "index"
+    "availability_from": "detail",
+    "closing_cost": 1009.0
    },
    "uid": "dvcresalemarket:BW23535",
    "active": true,
@@ -111409,7 +111502,8 @@
      "availability": "available",
      "status_raw": "Holiday Bonus Savings, Get an Additional $500 Off Now!"
     }
-   ]
+   ],
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -111511,7 +111605,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 889.0
    },
@@ -111707,7 +111801,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "can_close_after": "3/25/2027",
     "closing_cost": 1179.0
@@ -111725,7 +111819,7 @@
      "status_raw": "New"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -112563,7 +112657,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 969.0
    },
@@ -112586,7 +112680,7 @@
      "status_raw": "Reduced"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -113717,7 +113811,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 899.0
    },
@@ -113734,7 +113828,7 @@
      "status_raw": "Certified Hot Price"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -114878,7 +114972,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 919.0
    },
@@ -114905,7 +114999,7 @@
      "status_raw": "Certified Hot Price"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -114998,7 +115092,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "can_close_after": "2/21/2027",
     "closing_cost": 949.0
@@ -115978,7 +116072,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 1539.0
    },
@@ -115995,7 +116089,7 @@
      "status_raw": "Certified Hot Price"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -116034,7 +116128,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "can_close_after": "5/20/2027",
     "closing_cost": 1029.0
@@ -116052,7 +116146,7 @@
      "status_raw": "New"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -120599,7 +120693,7 @@
     "availability_from": "index"
    },
    "uid": "dvcresalemarket:GCB1874",
-   "active": true,
+   "active": false,
    "stale": false,
    "first_seen": "2026-12-12T17:59:36+00:00",
    "history": [
@@ -120614,7 +120708,8 @@
      "t": "2026-12-18T16:29:10+00:00",
      "status_raw": "Sale Pending"
     }
-   ]
+   ],
+   "gone_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -125677,7 +125772,7 @@
     "availability_from": "index"
    },
    "uid": "dvcresalemarket:HH91847",
-   "active": true,
+   "active": false,
    "stale": false,
    "first_seen": "2026-11-25T03:50:02+00:00",
    "history": [
@@ -125693,7 +125788,8 @@
      "availability": "pending",
      "status_raw": "Sale Pending"
     }
-   ]
+   ],
+   "gone_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -126902,7 +126998,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 619.0
    },
@@ -126919,7 +127015,7 @@
      "status_raw": "Small Contract"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -126958,7 +127054,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 679.0
    },
@@ -129020,7 +129116,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 679.0
    },
@@ -129037,7 +129133,7 @@
      "status_raw": "Small Contract"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -129132,7 +129228,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "can_close_after": "11/20/2026",
     "closing_cost": 679.0
@@ -129150,7 +129246,7 @@
      "status_raw": "Double Points"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -130664,7 +130760,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 619.0
    },
@@ -130681,7 +130777,7 @@
      "status_raw": "Small Contract"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -131128,7 +131224,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 679.0
    },
@@ -131150,7 +131246,7 @@
      "price_per_point": 122.0
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -133290,7 +133386,7 @@
    "expiration": 2057,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 699.0
    },
@@ -137692,7 +137788,7 @@
     "availability_from": "index"
    },
    "uid": "dvcresalemarket:PLB4737",
-   "active": true,
+   "active": false,
    "stale": false,
    "first_seen": "2026-12-12T17:59:36+00:00",
    "history": [
@@ -137707,7 +137803,8 @@
      "t": "2026-12-15T08:04:06+00:00",
      "status_raw": "Sale Pending"
     }
-   ]
+   ],
+   "gone_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -141043,7 +141140,7 @@
    "price": 18150.0,
    "price_per_point": 121.0,
    "use_year": 10,
-   "status_raw": "Offer Accepted",
+   "status_raw": "Sale Pending",
    "availability": "pending",
    "date_listed": null,
    "points_available": [
@@ -141091,6 +141188,10 @@
      "price_per_point": 121.0,
      "availability": "pending",
      "status_raw": "Offer Accepted"
+    },
+    {
+     "t": "2026-12-25T01:56:45+00:00",
+     "status_raw": "Sale Pending"
     }
    ]
   },
@@ -144100,7 +144201,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "closing_cost": 679.0
    },
    "uid": "dvcresalemarket:SS28819",
@@ -144613,7 +144714,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 659.0
    },
@@ -144630,7 +144731,7 @@
      "status_raw": "Small Contract"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -144727,7 +144828,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 679.0
    },
@@ -144744,7 +144845,7 @@
      "status_raw": "Small Contract"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -149188,7 +149289,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 1029.0
    },
@@ -149215,7 +149316,7 @@
      "status_raw": "Reduced"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -150243,7 +150344,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 869.0
    },
@@ -152300,7 +152401,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 719.0
    },
@@ -152466,7 +152567,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 679.0
    },
@@ -152600,7 +152701,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 679.0
    },
@@ -152617,7 +152718,7 @@
      "status_raw": "Small Contract"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -154179,7 +154280,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 849.0
    },
@@ -155303,7 +155404,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 1079.0
    },
@@ -155609,7 +155710,7 @@
    "expiration": 2054,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "detail",
+    "availability_from": "index",
     "also_on": "dvcmarket",
     "closing_cost": 719.0
    },
@@ -156606,7 +156707,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "can_close_after": "1/3/2027",
     "closing_cost": 769.0
    },
@@ -156623,7 +156724,7 @@
      "status_raw": "Certified Hot Price"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -156662,7 +156763,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 659.0
    },
@@ -156679,7 +156780,7 @@
      "status_raw": "Certified Hot Price"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -157134,7 +157235,7 @@
    "expiration": 2042,
    "detail_fetched": true,
    "extra": {
-    "availability_from": "index",
+    "availability_from": "detail",
     "also_on": "dvcmarket",
     "closing_cost": 639.0
    },
@@ -157177,7 +157278,7 @@
      "status_raw": "Certified Hot Price"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcresalemarket",
@@ -160080,7 +160181,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 17,
-    "date_listed_from": "detail",
+    "date_listed_from": "index_days",
     "internal_id": "2100",
     "value_score": 31,
     "also_on": "dvcmarket",
@@ -160268,7 +160369,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 7,
-    "date_listed_from": "index_days",
+    "date_listed_from": "detail",
     "internal_id": "2145",
     "value_score": 1,
     "also_on": "dvcmarket",
@@ -160293,7 +160394,7 @@
      "price_per_point": 133.0
     }
    ],
-   "detail_at": "2026-12-20T07:04:03+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcsales",
@@ -160395,7 +160496,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 0,
-    "date_listed_from": "detail",
+    "date_listed_from": "index_days",
     "internal_id": "1941",
     "value_score": 27,
     "also_on": "dvcmarket",
@@ -162220,7 +162321,7 @@
    "detail_fetched": true,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 34,
+    "days_on_market": 35,
     "date_listed_from": "index_days",
     "internal_id": "2021",
     "value_score": 50,
@@ -165064,7 +165165,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 45,
-    "date_listed_from": "index_days",
+    "date_listed_from": "detail",
     "internal_id": "1971",
     "value_score": 57,
     "also_on": "dvcmarket",
@@ -165115,7 +165216,7 @@
      "status_raw": "Live"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcsales",
@@ -165591,7 +165692,7 @@
    "use_year": 10,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-23",
+   "date_listed": "2026-11-24",
    "points_available": [
     {
      "uy": "2026-10",
@@ -166108,7 +166209,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 6,
-    "date_listed_from": "index_days",
+    "date_listed_from": "detail",
     "internal_id": "2114",
     "value_score": 62,
     "also_on": "dvcmarket",
@@ -166128,7 +166229,7 @@
      "status_raw": "Live"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcsales",
@@ -166232,7 +166333,7 @@
    "detail_fetched": true,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 6,
+    "days_on_market": 7,
     "date_listed_from": "index_days",
     "internal_id": "2160",
     "value_score": 30,
@@ -166267,7 +166368,7 @@
    "use_year": 2,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-21",
+   "date_listed": "2026-12-22",
    "points_available": [
     {
      "uy": "2026-02",
@@ -166312,6 +166413,66 @@
      "status_raw": "Live"
     }
    ]
+  },
+  {
+   "source": "dvcsales",
+   "listing_id": "BL551",
+   "url": "https://dvcsales.com/dvc-resale/bay-lake-tower/240-points/2191",
+   "resort_raw": "Bay Lake Tower",
+   "resort": "blt",
+   "points": 240,
+   "price": 28800.0,
+   "price_per_point": 120.0,
+   "use_year": 2,
+   "status_raw": "Live",
+   "availability": "available",
+   "date_listed": "2026-12-24",
+   "points_available": [
+    {
+     "uy": "2026-02",
+     "points": 0,
+     "banked": 0
+    },
+    {
+     "uy": "2027-02",
+     "points": 0,
+     "banked": 0
+    },
+    {
+     "uy": "2028-02",
+     "points": 0,
+     "banked": 0
+    }
+   ],
+   "availability_text": "2026: 0 | 2027: 0 | 2028: 0",
+   "dues_terms": null,
+   "dues_per_point": 9.14,
+   "subsidized_dues": null,
+   "expiration": 2060,
+   "detail_fetched": true,
+   "extra": {
+    "availability_from": "index",
+    "days_on_market": 0,
+    "date_listed_from": "detail",
+    "internal_id": "2191",
+    "value_score": 69,
+    "dues_year": 2027,
+    "us_seller": true
+   },
+   "uid": "dvcsales:BL551",
+   "active": true,
+   "stale": false,
+   "first_seen": "2026-12-25T01:56:45+00:00",
+   "history": [
+    {
+     "t": "2026-12-25T01:56:45+00:00",
+     "price": 28800.0,
+     "price_per_point": 120.0,
+     "availability": "available",
+     "status_raw": "Live"
+    }
+   ],
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcsales",
@@ -167953,8 +168114,8 @@
    "detail_fetched": true,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 22,
-    "date_listed_from": "detail",
+    "days_on_market": 23,
+    "date_listed_from": "index_days",
     "internal_id": "2074",
     "value_score": 29,
     "also_on": "dvcmarket",
@@ -168025,7 +168186,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 19,
-    "date_listed_from": "detail",
+    "date_listed_from": "index_days",
     "internal_id": "1595",
     "value_score": 43,
     "also_on": "dvcmarket",
@@ -168086,7 +168247,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 15,
-    "date_listed_from": "detail",
+    "date_listed_from": "index_days",
     "internal_id": "1859",
     "value_score": 29,
     "also_on": "dvcmarket",
@@ -168631,7 +168792,7 @@
    "detail_fetched": true,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 15,
+    "days_on_market": 16,
     "date_listed_from": "index_days",
     "internal_id": "2107",
     "value_score": 47,
@@ -169122,7 +169283,7 @@
    "use_year": 8,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-24",
+   "date_listed": "2026-11-25",
    "points_available": [
     {
      "uy": "2026-08",
@@ -169180,7 +169341,7 @@
    "use_year": 8,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-24",
+   "date_listed": "2026-11-25",
    "points_available": [
     {
      "uy": "2026-08",
@@ -169238,7 +169399,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-19",
+   "date_listed": "2026-12-20",
    "points_available": [
     {
      "uy": "2026-12",
@@ -169903,7 +170064,7 @@
    "use_year": 10,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-29",
+   "date_listed": "2026-11-30",
    "points_available": [
     {
      "uy": "2026-10",
@@ -169987,7 +170148,7 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 3,
+    "days_on_market": 4,
     "date_listed_from": "index_days",
     "internal_id": "2172",
     "value_score": 50,
@@ -170024,7 +170185,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-23",
+   "date_listed": "2026-12-24",
    "points_available": [
     {
      "uy": "2026-12",
@@ -170442,7 +170603,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-09",
+   "date_listed": "2026-11-10",
    "points_available": [
     {
      "uy": "2026-12",
@@ -170564,7 +170725,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-09",
+   "date_listed": "2026-11-10",
    "points_available": [
     {
      "uy": "2026-12",
@@ -170896,7 +171057,7 @@
    "use_year": 4,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-05",
+   "date_listed": "2026-12-06",
    "points_available": [
     {
      "uy": "2026-04",
@@ -171013,7 +171174,7 @@
    "use_year": 8,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-08",
+   "date_listed": "2026-12-09",
    "points_available": [
     {
      "uy": "2026-08",
@@ -171102,7 +171263,7 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 7,
+    "days_on_market": 8,
     "date_listed_from": "index_days",
     "internal_id": "2153",
     "value_score": 1,
@@ -171160,7 +171321,7 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 7,
+    "days_on_market": 8,
     "date_listed_from": "index_days",
     "internal_id": "2154",
     "value_score": 1,
@@ -171192,7 +171353,7 @@
    "use_year": 3,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-19",
+   "date_listed": "2026-12-20",
    "points_available": [
     {
      "uy": "2026-03",
@@ -171250,7 +171411,7 @@
    "use_year": 6,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-22",
+   "date_listed": "2026-12-23",
    "points_available": [
     {
      "uy": "2026-06",
@@ -172848,7 +173009,7 @@
    "detail_fetched": true,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 2,
+    "days_on_market": 3,
     "date_listed_from": "index_days",
     "internal_id": "2182",
     "value_score": 37,
@@ -174087,7 +174248,7 @@
    "use_year": 3,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-17",
+   "date_listed": "2026-11-18",
    "points_available": [
     {
      "uy": "2026-03",
@@ -174214,7 +174375,7 @@
    "use_year": 8,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-14",
+   "date_listed": "2026-12-15",
    "points_available": [
     {
      "uy": "2026-08",
@@ -174272,7 +174433,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-14",
+   "date_listed": "2026-12-15",
    "points_available": [
     {
      "uy": "2026-12",
@@ -174330,7 +174491,7 @@
    "use_year": 6,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-16",
+   "date_listed": "2026-12-17",
    "points_available": [
     {
      "uy": "2026-06",
@@ -174393,7 +174554,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-16",
+   "date_listed": "2026-12-17",
    "points_available": [
     {
      "uy": "2026-12",
@@ -174459,7 +174620,7 @@
    "use_year": 8,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-16",
+   "date_listed": "2026-12-17",
    "points_available": [
     {
      "uy": "2026-08",
@@ -174522,7 +174683,7 @@
    "use_year": 2,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-20",
+   "date_listed": "2026-12-21",
    "points_available": [
     {
      "uy": "2026-02",
@@ -174649,7 +174810,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-23",
+   "date_listed": "2026-12-24",
    "points_available": [
     {
      "uy": "2026-12",
@@ -174784,7 +174945,7 @@
    "use_year": 6,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-16",
+   "date_listed": "2026-11-17",
    "points_available": [
     {
      "uy": "2026-06",
@@ -174901,7 +175062,7 @@
    "use_year": 6,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-06",
+   "date_listed": "2026-12-07",
    "points_available": [
     {
      "uy": "2026-06",
@@ -175587,7 +175748,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-09",
+   "date_listed": "2026-11-10",
    "points_available": [
     {
      "uy": "2026-12",
@@ -175686,7 +175847,7 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 44,
+    "days_on_market": 45,
     "date_listed_from": "index_days",
     "internal_id": "1976",
     "value_score": 81,
@@ -175723,7 +175884,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-12",
+   "date_listed": "2026-11-13",
    "points_available": [
     {
      "uy": "2026-12",
@@ -175781,7 +175942,7 @@
    "use_year": 4,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-12",
+   "date_listed": "2026-11-13",
    "points_available": [
     {
      "uy": "2026-04",
@@ -175929,7 +176090,7 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 35,
+    "days_on_market": 36,
     "date_listed_from": "index_days",
     "internal_id": "2016",
     "value_score": 44,
@@ -175961,7 +176122,7 @@
    "use_year": 10,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-11-21",
+   "date_listed": "2026-11-22",
    "points_available": [
     {
      "uy": "2026-10",
@@ -176045,7 +176206,7 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 24,
+    "days_on_market": 25,
     "date_listed_from": "index_days",
     "internal_id": "2067",
     "value_score": 56,
@@ -176082,7 +176243,7 @@
    "use_year": 3,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-05",
+   "date_listed": "2026-12-06",
    "points_available": [
     {
      "uy": "2026-03",
@@ -176166,7 +176327,7 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "days_on_market": 15,
+    "days_on_market": 16,
     "date_listed_from": "index_days",
     "internal_id": "2106",
     "value_score": 55,
@@ -176267,7 +176428,7 @@
    "use_year": 2,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-16",
+   "date_listed": "2026-12-17",
    "points_available": [
     {
      "uy": "2026-02",
@@ -176384,7 +176545,7 @@
    "use_year": 2,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-17",
+   "date_listed": "2026-12-18",
    "points_available": [
     {
      "uy": "2026-02",
@@ -176442,7 +176603,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-21",
+   "date_listed": "2026-12-22",
    "points_available": [
     {
      "uy": "2026-12",
@@ -176500,7 +176661,7 @@
    "use_year": 12,
    "status_raw": "Live",
    "availability": "available",
-   "date_listed": "2026-12-22",
+   "date_listed": "2026-12-23",
    "points_available": [
     {
      "uy": "2026-12",
@@ -180027,7 +180188,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 41,
-    "date_listed_from": "detail",
+    "date_listed_from": "index_days",
     "internal_id": "1993",
     "value_score": 42,
     "also_on": "dvcmarket",
@@ -180993,7 +181154,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 13,
-    "date_listed_from": "detail",
+    "date_listed_from": "index_days",
     "internal_id": "2116",
     "value_score": 12,
     "also_on": "dvcmarket",
@@ -181054,7 +181215,7 @@
    "extra": {
     "availability_from": "index",
     "days_on_market": 13,
-    "date_listed_from": "detail",
+    "date_listed_from": "index_days",
     "internal_id": "2117",
     "value_score": 12,
     "also_on": "dvcmarket",
@@ -182475,8 +182636,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115279,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116388,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "low_but_firm": true
    },
@@ -182550,8 +182711,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115280,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116389,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "low_but_firm": true
    },
@@ -182620,8 +182781,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115281,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116390,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "low_but_firm": true
    },
@@ -182685,8 +182846,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115282,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116391,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "low_but_firm": true
    },
@@ -182750,8 +182911,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115283,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116392,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK"
    },
    "uid": "dvcshop:AK435i",
@@ -183091,8 +183252,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115299,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116408,
+    "modified": "2026-12-24 20:55:04",
     "resort_abbr": "AK",
     "low_but_firm": true,
     "offer_deadline": "BEST & FINAL OFFER BY 5PM ER 11/20"
@@ -183162,8 +183323,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115300,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116409,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "low_but_firm": true
    },
@@ -183308,8 +183469,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115301,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116410,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "low_but_firm": true
    },
@@ -183375,8 +183536,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115302,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116411,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "low_but_firm": true,
     "also_on": "dvcmarket"
@@ -183438,8 +183599,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115835,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116384,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AK",
     "low_but_firm": true,
     "also_on": "dvcmarket"
@@ -183501,8 +183662,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115284,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116393,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK"
    },
    "uid": "dvcshop:AK524SN",
@@ -183623,8 +183784,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115285,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116394,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK"
    },
    "uid": "dvcshop:AK554AM",
@@ -183687,8 +183848,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115286,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116395,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK"
    },
    "uid": "dvcshop:AK559SM",
@@ -183863,8 +184024,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115287,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116396,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "12/30/26"
    },
@@ -183933,8 +184094,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115288,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116397,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "12/30/26"
    },
@@ -184074,8 +184235,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115289,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116398,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "12/27/26"
    },
@@ -184144,8 +184305,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115278,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116387,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "3/15/27"
    },
@@ -184219,8 +184380,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115290,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116399,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "1/17/27"
    },
@@ -184289,8 +184450,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115291,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116400,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "4/21/27"
    },
@@ -184354,8 +184515,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115292,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116401,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "12/31/26"
    },
@@ -184419,8 +184580,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115293,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116402,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "1/11/27"
    },
@@ -184497,8 +184658,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115294,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116403,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "4/10/27"
    },
@@ -184575,8 +184736,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115276,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116385,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "3/2/27",
     "also_on": "dvcmarket"
@@ -184646,8 +184807,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115295,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116404,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "5/3/27"
    },
@@ -184781,8 +184942,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115296,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116405,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "4/24/27"
    },
@@ -184856,8 +185017,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115277,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116386,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "4/24/27"
    },
@@ -184936,8 +185097,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115297,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116406,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "5/27/27",
     "also_on": "dvcmarket"
@@ -185007,8 +185168,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115298,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116407,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AK",
     "can_close_after": "6/18/27",
     "also_on": "dvcmarket"
@@ -185266,8 +185427,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115355,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116464,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "low_but_firm": true
    },
@@ -185411,8 +185572,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115356,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116465,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "low_but_firm": true
    },
@@ -185560,8 +185721,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115304,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116413,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "low_but_firm": true
    },
@@ -185630,8 +185791,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115305,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116414,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL245",
@@ -185840,8 +186001,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115306,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116415,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -185926,8 +186087,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115845,
-    "modified": "2026-12-24 16:30:07",
+    "post_id": 116270,
+    "modified": "2026-12-24 20:55:05",
     "resort_abbr": "AUL",
     "low_but_firm": true,
     "also_on": "dvcmarket"
@@ -186000,8 +186161,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115846,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116271,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "low_but_firm": true
    },
@@ -186123,8 +186284,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115357,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116466,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL528CL",
@@ -186211,8 +186372,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115358,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116467,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL542R",
@@ -186299,8 +186460,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115359,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116468,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL583PN",
@@ -186387,8 +186548,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115303,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116412,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -186517,8 +186678,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115360,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116469,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "low_but_firm": true
    },
@@ -186606,8 +186767,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115361,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116470,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL722DL",
@@ -186759,8 +186920,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115362,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116471,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "1/14/26"
    },
@@ -186848,8 +187009,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115307,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116416,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL761JS",
@@ -186987,8 +187148,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115363,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116472,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "11/1/26"
    },
@@ -187081,8 +187242,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115308,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116417,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "8/12/26"
    },
@@ -187151,8 +187312,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115364,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116473,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL800BL",
@@ -187416,8 +187577,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115365,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116474,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL807BM",
@@ -187509,8 +187670,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115309,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116418,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -187585,8 +187746,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115366,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116475,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL810BM",
@@ -187673,8 +187834,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115310,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116419,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL812SM",
@@ -187742,8 +187903,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115311,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116420,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "9/28/26",
     "also_on": "dvcmarket"
@@ -187821,8 +187982,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115367,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116476,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "9/28/26"
    },
@@ -187907,8 +188068,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115312,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116421,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -187980,8 +188141,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115368,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116477,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL820BL",
@@ -188130,8 +188291,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115313,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116422,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "11/8/26",
     "also_on": "dvcmarket"
@@ -188209,8 +188370,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115314,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116423,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "9/30/26",
     "also_on": "dvcmarket"
@@ -188288,8 +188449,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115315,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116424,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "9/30/26"
    },
@@ -188361,8 +188522,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115369,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116478,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL849SM",
@@ -188438,8 +188599,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115316,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116425,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "9/28/26",
     "also_on": "dvcmarket"
@@ -188517,8 +188678,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115317,
-    "modified": "2026-12-24 10:15:04",
+    "post_id": 116426,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL861JS",
@@ -188599,8 +188760,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115370,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116479,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "1/24/27"
    },
@@ -188677,8 +188838,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115318,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116427,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "1/4/27"
    },
@@ -188760,8 +188921,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115319,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116428,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "10/26/26"
    },
@@ -188919,8 +189080,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115320,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116429,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "1/29/27",
     "also_on": "dvcmarket"
@@ -188993,8 +189154,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115371,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116480,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL869BL",
@@ -189070,8 +189231,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115321,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116430,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "3/7/27",
     "also_on": "dvcmarket"
@@ -189149,8 +189310,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115372,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116481,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "2/7/27"
    },
@@ -189302,8 +189463,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115375,
-    "modified": "2026-12-24 16:30:07",
+    "post_id": 116484,
+    "modified": "2026-12-24 20:55:04",
     "resort_abbr": "AUL",
     "can_close_after": "2/2/27",
     "also_on": "dvcmarket"
@@ -189399,8 +189560,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115322,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116431,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -189483,8 +189644,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115323,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116432,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -189561,8 +189722,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115324,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116433,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -189639,8 +189800,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115325,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116434,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -189717,8 +189878,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115326,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116435,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "4/12/27",
     "also_on": "dvcmarket"
@@ -189796,8 +189957,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115327,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116436,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL880BL",
@@ -189873,8 +190034,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115328,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116437,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -189959,8 +190120,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115329,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116438,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -190045,8 +190206,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115330,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116439,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL883PN",
@@ -190122,8 +190283,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115331,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116440,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "10/20/26",
     "also_on": "dvcmarket"
@@ -190201,8 +190362,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115332,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116441,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "3/1/27",
     "also_on": "dvcmarket"
@@ -190285,8 +190446,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115333,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116442,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "5/5/27",
     "also_on": "dvcmarket"
@@ -190364,8 +190525,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115373,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116482,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL888PN",
@@ -190441,8 +190602,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115334,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116443,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL893CL",
@@ -190518,8 +190679,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115335,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116444,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "11/18/26",
     "also_on": "dvcmarket"
@@ -190597,8 +190758,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115376,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116485,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL897AM",
@@ -190695,8 +190856,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115377,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116223,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -190794,8 +190955,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115336,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116445,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "7/15/27",
     "also_on": "dvcmarket"
@@ -190873,8 +191034,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115354,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116463,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "1/23/27"
    },
@@ -190951,8 +191112,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115337,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116446,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191040,8 +191201,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115338,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116447,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL901PM",
@@ -191122,8 +191283,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115339,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116448,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191200,8 +191361,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115340,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116449,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191278,8 +191439,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115341,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116450,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191356,8 +191517,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115342,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116451,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191434,8 +191595,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115343,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116452,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "1/15/27",
     "also_on": "dvcmarket"
@@ -191508,8 +191669,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115344,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116453,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191573,8 +191734,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115345,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116454,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191646,8 +191807,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115346,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116455,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191777,8 +191938,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115348,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116457,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191850,8 +192011,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115349,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116458,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -191936,8 +192097,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115350,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116459,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -192071,8 +192232,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115352,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116461,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket",
     "duplicates": [
@@ -192147,8 +192308,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115353,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116462,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "2/5/27",
     "also_on": "dvcmarket"
@@ -192226,8 +192387,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115379,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116225,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "12/20/26",
     "also_on": "dvcmarket"
@@ -192313,8 +192474,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115374,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116483,
+    "modified": "2026-12-24 20:05:03",
     "resort_abbr": "AUL",
     "can_close_after": "4/22/27"
    },
@@ -192480,8 +192641,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115378,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116224,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL918AT",
@@ -192578,8 +192739,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115380,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116226,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL918BL",
@@ -192668,8 +192829,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115381,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116227,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "5/22/27",
     "also_on": "dvcmarket"
@@ -192752,8 +192913,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115382,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116228,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "4/10/27",
     "also_on": "dvcmarket"
@@ -192828,8 +192989,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115383,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116229,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "3/11/27",
     "also_on": "dvcmarket"
@@ -192899,8 +193060,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115384,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116230,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -192964,8 +193125,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115385,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116231,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "free_points": 364
    },
@@ -193050,8 +193211,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115386,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116232,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "2/10/27",
     "also_on": "dvcmarket"
@@ -193126,8 +193287,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115387,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116233,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "2/27/27",
     "also_on": "dvcmarket"
@@ -193197,8 +193358,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115388,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116234,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL926DL",
@@ -193266,8 +193427,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115389,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116235,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -193336,8 +193497,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115390,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116236,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL928DL",
@@ -193410,8 +193571,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115391,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116237,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "4/8/27",
     "also_on": "dvcmarket"
@@ -193481,8 +193642,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115392,
-    "modified": "2026-12-24 03:35:03",
+    "post_id": 116238,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "3/1/27",
     "also_on": "dvcmarket"
@@ -193552,8 +193713,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115614,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116239,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -193617,8 +193778,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115615,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116240,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -193687,8 +193848,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115616,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116241,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "3/1/27"
    },
@@ -193757,8 +193918,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115617,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116242,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "5/1/27"
    },
@@ -193840,8 +194001,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115618,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116243,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "5/17/27",
     "also_on": "dvcmarket"
@@ -193916,8 +194077,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115619,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116244,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "4/3/27"
    },
@@ -193991,8 +194152,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115620,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116245,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "4/3/27",
     "also_on": "dvcmarket"
@@ -194062,8 +194223,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115621,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116246,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL938DL",
@@ -194131,8 +194292,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115622,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116247,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL939DL",
@@ -194205,8 +194366,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115623,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116248,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "6/27/27"
    },
@@ -194280,8 +194441,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115624,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116249,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "6/27/27",
     "also_on": "dvcmarket"
@@ -194351,8 +194512,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115625,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116250,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL942DL",
@@ -194415,8 +194576,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115626,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116251,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "free_points": 320
    },
@@ -194490,8 +194651,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115627,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116252,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "3/19/27",
     "also_on": "dvcmarket"
@@ -194556,8 +194717,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115628,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116253,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "free_points": 170
    },
@@ -194631,8 +194792,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115629,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116254,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "3/13/27",
     "also_on": "dvcmarket"
@@ -194702,8 +194863,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115630,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116255,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -194783,8 +194944,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115631,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116256,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "3/6/27",
     "also_on": "dvcmarket"
@@ -194859,8 +195020,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115632,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116257,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "6/3/27",
     "also_on": "dvcmarket"
@@ -194935,8 +195096,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115633,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116258,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "6/3/27"
    },
@@ -195015,8 +195176,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115634,
-    "modified": "2026-12-24 14:35:03",
+    "post_id": 116259,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "5/23/27",
     "also_on": "dvcmarket"
@@ -195091,8 +195252,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115635,
-    "modified": "2026-12-24 16:30:07",
+    "post_id": 116260,
+    "modified": "2026-12-24 20:55:05",
     "resort_abbr": "AUL",
     "can_close_after": "5/19/27"
    },
@@ -195166,8 +195327,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115836,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116261,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -195241,8 +195402,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115837,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116262,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "8/21/27",
     "also_on": "dvcmarket"
@@ -195317,8 +195478,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115838,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116263,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "9/13/27",
     "also_on": "dvcmarket"
@@ -195393,8 +195554,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115839,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116264,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "8/21/27",
     "also_on": "dvcmarket"
@@ -195464,8 +195625,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115840,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116265,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "4/15/27",
     "also_on": "dvcmarket",
@@ -195538,8 +195699,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115841,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116266,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "4/22/27",
     "also_on": "dvcmarket"
@@ -195609,8 +195770,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115842,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116267,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "also_on": "dvcmarket"
    },
@@ -195679,8 +195840,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115843,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116268,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL960BM",
@@ -195761,8 +195922,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115844,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116269,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "5/21/27",
     "also_on": "dvcmarket"
@@ -195840,8 +196001,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115847,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116272,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL962DL",
@@ -195909,8 +196070,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115848,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116273,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL"
    },
    "uid": "dvcshop:AUL963YM",
@@ -195978,8 +196139,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115849,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116274,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "AUL",
     "can_close_after": "6/3/27"
    },
@@ -196048,8 +196209,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115858,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116283,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BC",
     "can_close_after": "3/13/27",
     "also_on": "dvcmarket"
@@ -196135,8 +196296,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115850,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116275,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BLT"
    },
    "uid": "dvcshop:BLT257LBF1",
@@ -196215,8 +196376,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115851,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116276,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BLT"
    },
    "uid": "dvcshop:BLT260",
@@ -196528,8 +196689,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115857,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116282,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BLT",
     "also_on": "dvcmarket"
    },
@@ -196593,8 +196754,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115852,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116277,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BLT"
    },
    "uid": "dvcshop:BLT505CL",
@@ -196678,8 +196839,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115853,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116278,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BLT",
     "can_close_after": "2/23/27"
    },
@@ -196843,8 +197004,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115854,
-    "modified": "2026-12-24 16:30:07",
+    "post_id": 116279,
+    "modified": "2026-12-24 20:55:05",
     "resort_abbr": "BLT",
     "can_close_after": "1/15/27"
    },
@@ -196929,8 +197090,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115855,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116280,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BLT",
     "can_close_after": "1/19/27"
    },
@@ -197020,8 +197181,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115856,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116281,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BLT",
     "can_close_after": "6/18/27"
    },
@@ -197106,8 +197267,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115866,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116291,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BR",
     "low_but_firm": true,
     "also_on": "dvcmarket"
@@ -197283,8 +197444,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115859,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116284,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BW",
     "low_but_firm": true
    },
@@ -197364,8 +197525,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115860,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116285,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BW",
     "low_but_firm": true
    },
@@ -197445,8 +197606,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115861,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116286,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BW"
    },
    "uid": "dvcshop:BW213",
@@ -197530,8 +197691,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115862,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116287,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BW",
     "can_close_after": "1/19/27"
    },
@@ -197737,8 +197898,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115864,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116289,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BW",
     "low_but_firm": true
    },
@@ -197812,8 +197973,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115865,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116290,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BW",
     "low_but_firm": true
    },
@@ -197887,8 +198048,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115863,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116288,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "BW",
     "can_close_after": "6/9/27"
    },
@@ -198371,8 +198532,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115867,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116292,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "CC",
     "offer_deadline": "BEST AND FINAL OFFER SUBMiTTED BY 5PM ET 10/29"
    },
@@ -198480,8 +198641,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115868,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116293,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "CC",
     "offer_deadline": "BEST & HIGHEST OFFER BY 5PM ET 12/3"
    },
@@ -198565,8 +198726,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115869,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116294,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "CC",
     "low_but_firm": true
    },
@@ -199146,8 +199307,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115872,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116297,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "GF",
     "low_but_firm": true
    },
@@ -199221,8 +199382,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115873,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116298,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "GF",
     "low_but_firm": true,
     "also_on": "dvcmarket"
@@ -199360,8 +199521,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115870,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116295,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "GF",
     "can_close_after": "5/13/27"
    },
@@ -199530,8 +199691,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115871,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116296,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "GF",
     "can_close_after": "10/15/27",
     "also_on": "dvcmarket"
@@ -199609,8 +199770,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115874,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116299,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "HH",
     "low_but_firm": true
    },
@@ -199706,8 +199867,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115875,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116300,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "HH",
     "low_but_firm": true
    },
@@ -199808,8 +199969,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115876,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116301,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "HH",
     "can_close_after": "4/11/27"
    },
@@ -199905,8 +200066,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115877,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116302,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "HH"
    },
    "uid": "dvcshop:HH506PM",
@@ -199990,8 +200151,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115880,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116305,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW"
    },
    "uid": "dvcshop:OKW254",
@@ -200172,8 +200333,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115878,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116303,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "also_on": "dvcmarket"
    },
@@ -200296,8 +200457,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115879,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116304,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "4/3/27",
     "low_but_firm": true
@@ -200399,8 +200560,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115881,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116306,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "4/3/27",
     "low_but_firm": true
@@ -200503,8 +200664,8 @@
    "extra": {
     "price_derived": true,
     "availability_from": "index",
-    "post_id": 115762,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116311,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "low_but_firm": true
    },
@@ -200681,8 +200842,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115764,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116313,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "low_but_firm": true
    },
@@ -200763,8 +200924,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115765,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116314,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "low_but_firm": true
    },
@@ -200841,8 +201002,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115882,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116307,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "4/19/26"
    },
@@ -201030,8 +201191,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115883,
-    "modified": "2026-12-24 15:00:08",
+    "post_id": 116308,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "12/27/26"
    },
@@ -201227,8 +201388,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115760,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116309,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "12/12/26"
    },
@@ -201329,8 +201490,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115761,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116310,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "12/19/26"
    },
@@ -201439,8 +201600,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115763,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116312,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "2/17/27",
     "also_on": "dvcmarket"
@@ -201531,8 +201692,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115766,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116315,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "9/5/27",
     "low_but_firm": true,
@@ -201606,8 +201767,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115767,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116316,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "4/10/27"
    },
@@ -201681,8 +201842,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115768,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116317,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "4/28/27"
    },
@@ -201756,8 +201917,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115769,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116318,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "4/10/27"
    },
@@ -201831,8 +201992,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115770,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116319,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "OKW",
     "can_close_after": "5/16/27"
    },
@@ -202307,8 +202468,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115771,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116320,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "POLY",
     "can_close_after": "1/11/27"
    },
@@ -202417,8 +202578,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115772,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116321,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "POLY",
     "can_close_after": "3/1/27"
    },
@@ -202527,8 +202688,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115773,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116322,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "POLY",
     "can_close_after": "4/7/27"
    },
@@ -202632,8 +202793,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115774,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116323,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "POLY"
    },
    "uid": "dvcshop:POLY519BM",
@@ -202724,8 +202885,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115777,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116326,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR",
     "low_but_firm": true
    },
@@ -202834,8 +202995,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115778,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116327,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR",
     "low_but_firm": true
    },
@@ -202939,8 +203100,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115779,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116328,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR"
    },
    "uid": "dvcshop:RIV197",
@@ -203053,8 +203214,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115780,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116329,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR",
     "low_but_firm": true
    },
@@ -203158,8 +203319,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115781,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116330,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR"
    },
    "uid": "dvcshop:RIV219",
@@ -203463,8 +203624,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115782,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116331,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR",
     "low_but_firm": true
    },
@@ -203863,8 +204024,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115783,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116332,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR",
     "low_but_firm": true,
     "also_on": "dvcmarket"
@@ -203929,8 +204090,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115784,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116333,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR"
    },
    "uid": "dvcshop:RIV233",
@@ -204003,8 +204164,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115775,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116324,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR",
     "can_close_after": "3/5/27",
     "also_on": "dvcmarket"
@@ -204114,8 +204275,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115776,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116325,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "RR",
     "can_close_after": "3/5/27"
    },
@@ -204219,8 +204380,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115799,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116348,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR"
    },
    "uid": "dvcshop:SSR491",
@@ -204312,8 +204473,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115800,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116349,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -204406,8 +204567,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115801,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116350,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -204495,8 +204656,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115802,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116351,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -204686,8 +204847,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115803,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116352,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -204791,8 +204952,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115804,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116353,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -204896,8 +205057,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115805,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116354,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -205006,8 +205167,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115806,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116355,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR"
    },
    "uid": "dvcshop:SSR542",
@@ -205120,8 +205281,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115807,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116356,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR"
    },
    "uid": "dvcshop:SSR549",
@@ -205237,8 +205398,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115808,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116357,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -205358,8 +205519,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115809,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116358,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "7/27/26"
    },
@@ -205476,8 +205637,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115810,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116359,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "9/8/26"
    },
@@ -205647,8 +205808,8 @@
    "extra": {
     "price_derived": true,
     "availability_from": "index",
-    "post_id": 115811,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116360,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "4/11/27",
     "low_but_firm": true
@@ -205761,8 +205922,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115812,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116361,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "4/11/27",
     "low_but_firm": true
@@ -205880,8 +206041,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115785,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116334,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -205982,8 +206143,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115798,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116347,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true,
     "also_on": "dvcmarket"
@@ -206087,8 +206248,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115813,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116362,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -206831,8 +206992,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115824,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116373,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -206913,8 +207074,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115825,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116374,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -207085,8 +207246,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115814,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116363,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "1/12/27"
    },
@@ -207198,8 +207359,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115827,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116376,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "low_but_firm": true
    },
@@ -207475,8 +207636,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115815,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116364,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "12/14/26"
    },
@@ -207593,8 +207754,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115816,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116365,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "2/2/27"
    },
@@ -207711,8 +207872,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115817,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116366,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "2/2/27"
    },
@@ -207813,8 +207974,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115786,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116335,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "2/2/27",
     "also_on": "dvcmarket"
@@ -207929,8 +208090,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115787,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116336,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "4/12/27",
     "also_on": "dvcmarket"
@@ -208040,8 +208201,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115818,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116367,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "12/28/26"
    },
@@ -208147,8 +208308,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115788,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116337,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "also_on": "dvcmarket"
    },
@@ -208257,8 +208418,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115789,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116338,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "also_on": "dvcmarket"
    },
@@ -208367,8 +208528,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115790,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116339,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "5/29/27",
     "also_on": "dvcmarket"
@@ -208478,8 +208639,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115791,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116340,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "also_on": "dvcmarket"
    },
@@ -208588,8 +208749,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115792,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116341,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "also_on": "dvcmarket"
    },
@@ -208706,8 +208867,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115793,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116342,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "2/20/27",
     "also_on": "dvcmarket"
@@ -208825,8 +208986,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115797,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116346,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR"
    },
    "uid": "dvcshop:SSR611PS",
@@ -208923,8 +209084,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115819,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116368,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "1/23/27"
    },
@@ -209104,8 +209265,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115794,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116343,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "1/27/27",
     "also_on": "dvcmarket"
@@ -209286,8 +209447,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115795,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116344,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "4/25/27",
     "also_on": "dvcmarket"
@@ -209599,8 +209760,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115796,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116345,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "2/25/27"
    },
@@ -209806,8 +209967,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115820,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116369,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "2/23/27"
    },
@@ -209905,8 +210066,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115821,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116370,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "also_on": "dvcmarket"
    },
@@ -209996,8 +210157,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115822,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116371,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "6/1/27"
    },
@@ -210082,8 +210243,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115823,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116372,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "can_close_after": "3/6/27",
     "also_on": "dvcmarket"
@@ -210169,8 +210330,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115826,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116375,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "SSR",
     "also_on": "dvcmarket"
    },
@@ -210406,8 +210567,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115831,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116380,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "VB"
    },
    "uid": "dvcshop:VB500DM",
@@ -210502,8 +210663,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115832,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116381,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "VB"
    },
    "uid": "dvcshop:VB515LBF",
@@ -210603,8 +210764,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115833,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116382,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "VB",
     "can_close_after": "1/27/27"
    },
@@ -210776,8 +210937,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115828,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116377,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "VB"
    },
    "uid": "dvcshop:VB527BL",
@@ -210883,8 +211044,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115829,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116378,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "VB"
    },
    "uid": "dvcshop:VB538BV",
@@ -210989,8 +211150,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115834,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116383,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "VB",
     "can_close_after": "5/8/27"
    },
@@ -211166,8 +211327,8 @@
    "detail_fetched": false,
    "extra": {
     "availability_from": "index",
-    "post_id": 115830,
-    "modified": "2026-12-24 14:55:04",
+    "post_id": 116379,
+    "modified": "2026-12-24 20:00:06",
     "resort_abbr": "VB",
     "also_on": "dvcmarket"
    },
@@ -216593,7 +216754,7 @@
      "status_raw": "active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcstore",
@@ -216723,7 +216884,7 @@
      "status_raw": "active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcstore",
@@ -220167,7 +220328,7 @@
      "status_raw": "active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "dvcstore",
@@ -227286,7 +227447,7 @@
      "status_raw": "Available"
     }
    ],
-   "detail_at": "2026-12-24T21:42:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "magicresales",
@@ -227343,7 +227504,8 @@
      "availability": "available",
      "status_raw": "Available"
     }
-   ]
+   ],
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "magicresales",
@@ -235918,7 +236080,7 @@
      "status_raw": "Active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "vacationclublife",
@@ -236023,7 +236185,7 @@
      "status_raw": "Active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "vacationclublife",
@@ -236078,7 +236240,7 @@
      "status_raw": "Active"
     }
    ],
-   "detail_at": "2026-12-21T22:34:00+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "vacationclublife",
@@ -236347,7 +236509,7 @@
      "status_raw": "Active"
     }
    ],
-   "detail_at": "2026-12-19T22:33:09+00:00"
+   "detail_at": "2026-12-25T01:56:45+00:00"
   },
   {
    "source": "vacationclublife",
